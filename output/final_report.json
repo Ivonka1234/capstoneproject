@@ -1,0 +1,3516 @@
+{
+  "20824105.pdf": {
+    "filename": "20824105.pdf",
+    "similarity_score": "27.8%",
+    "skill_match_score": "6.7%",
+    "matched_skills": [
+      "firewalls"
+    ],
+    "missing_skills": [
+      "ccna certification",
+      "cisco",
+      "communication",
+      "cybersecurity",
+      "dhcp",
+      "dns",
+      "linux",
+      "networking",
+      "routing",
+      "switching",
+      "tcp/ip",
+      "teamwork",
+      "vpn",
+      "windows server"
+    ],
+    "stats": {
+      "jd_skills_total": 15,
+      "resume_skills_total": 35,
+      "matched_count": 1,
+      "missing_count": 14
+    }
+  },
+  "31243710.pdf": {
+    "filename": "31243710.pdf",
+    "similarity_score": "24.0%",
+    "skill_match_score": "0.0%",
+    "matched_skills": [],
+    "missing_skills": [
+      "ccna certification",
+      "cisco",
+      "communication",
+      "cybersecurity",
+      "dhcp",
+      "dns",
+      "firewalls",
+      "linux",
+      "networking",
+      "routing",
+      "switching",
+      "tcp/ip",
+      "teamwork",
+      "vpn",
+      "windows server"
+    ],
+    "stats": {
+      "jd_skills_total": 15,
+      "resume_skills_total": 32,
+      "matched_count": 0,
+      "missing_count": 15
+    }
+  },
+  "15651486.pdf": {
+    "filename": "15651486.pdf",
+    "similarity_score": "21.9%",
+    "skill_match_score": "6.7%",
+    "matched_skills": [
+      "networking"
+    ],
+    "missing_skills": [
+      "ccna certification",
+      "cisco",
+      "communication",
+      "cybersecurity",
+      "dhcp",
+      "dns",
+      "firewalls",
+      "linux",
+      "routing",
+      "switching",
+      "tcp/ip",
+      "teamwork",
+      "vpn",
+      "windows server"
+    ],
+    "stats": {
+      "jd_skills_total": 15,
+      "resume_skills_total": 52,
+      "matched_count": 1,
+      "missing_count": 14
+    }
+  },
+  "17641670.pdf": {
+    "filename": "17641670.pdf",
+    "similarity_score": "17.1%",
+    "skill_match_score": "13.3%",
+    "matched_skills": [
+      "communication",
+      "teamwork"
+    ],
+    "missing_skills": [
+      "ccna certification",
+      "cisco",
+      "cybersecurity",
+      "dhcp",
+      "dns",
+      "firewalls",
+      "linux",
+      "networking",
+      "routing",
+      "switching",
+      "tcp/ip",
+      "vpn",
+      "windows server"
+    ],
+    "stats": {
+      "jd_skills_total": 15,
+      "resume_skills_total": 36,
+      "matched_count": 2,
+      "missing_count": 13
+    }
+  },
+  "13477922.pdf": {
+    "filename": "13477922.pdf",
+    "similarity_score": "17.0%",
+    "skill_match_score": "0.0%",
+    "matched_skills": [],
+    "missing_skills": [
+      "ccna certification",
+      "cisco",
+      "communication",
+      "cybersecurity",
+      "dhcp",
+      "dns",
+      "firewalls",
+      "linux",
+      "networking",
+      "routing",
+      "switching",
+      "tcp/ip",
+      "teamwork",
+      "vpn",
+      "windows server"
+    ],
+    "stats": {
+      "jd_skills_total": 15,
+      "resume_skills_total": 36,
+      "matched_count": 0,
+      "missing_count": 15
+    }
+  },
+  "17688766.pdf": {
+    "filename": "17688766.pdf",
+    "similarity_score": "15.0%",
+    "skill_match_score": "20.0%",
+    "matched_skills": [
+      "dhcp",
+      "dns",
+      "vpn"
+    ],
+    "missing_skills": [
+      "ccna certification",
+      "cisco",
+      "communication",
+      "cybersecurity",
+      "firewalls",
+      "linux",
+      "networking",
+      "routing",
+      "switching",
+      "tcp/ip",
+      "teamwork",
+      "windows server"
+    ],
+    "stats": {
+      "jd_skills_total": 15,
+      "resume_skills_total": 38,
+      "matched_count": 3,
+      "missing_count": 12
+    }
+  },
+  "20879311.pdf": {
+    "filename": "20879311.pdf",
+    "similarity_score": "12.8%",
+    "skill_match_score": "6.7%",
+    "matched_skills": [
+      "communication"
+    ],
+    "missing_skills": [
+      "ccna certification",
+      "cisco",
+      "cybersecurity",
+      "dhcp",
+      "dns",
+      "firewalls",
+      "linux",
+      "networking",
+      "routing",
+      "switching",
+      "tcp/ip",
+      "teamwork",
+      "vpn",
+      "windows server"
+    ],
+    "stats": {
+      "jd_skills_total": 15,
+      "resume_skills_total": 23,
+      "matched_count": 1,
+      "missing_count": 14
+    }
+  },
+  "13836471.pdf": {
+    "filename": "13836471.pdf",
+    "similarity_score": "12.2%",
+    "skill_match_score": "0.0%",
+    "matched_skills": [],
+    "missing_skills": [
+      "ccna certification",
+      "cisco",
+      "communication",
+      "cybersecurity",
+      "dhcp",
+      "dns",
+      "firewalls",
+      "linux",
+      "networking",
+      "routing",
+      "switching",
+      "tcp/ip",
+      "teamwork",
+      "vpn",
+      "windows server"
+    ],
+    "stats": {
+      "jd_skills_total": 15,
+      "resume_skills_total": 36,
+      "matched_count": 0,
+      "missing_count": 15
+    }
+  },
+  "16533554.pdf": {
+    "filename": "16533554.pdf",
+    "similarity_score": "11.9%",
+    "skill_match_score": "20.0%",
+    "matched_skills": [
+      "dhcp",
+      "dns",
+      "tcp/ip"
+    ],
+    "missing_skills": [
+      "ccna certification",
+      "cisco",
+      "communication",
+      "cybersecurity",
+      "firewalls",
+      "linux",
+      "networking",
+      "routing",
+      "switching",
+      "teamwork",
+      "vpn",
+      "windows server"
+    ],
+    "stats": {
+      "jd_skills_total": 15,
+      "resume_skills_total": 51,
+      "matched_count": 3,
+      "missing_count": 12
+    }
+  },
+  "27770859.pdf": {
+    "filename": "27770859.pdf",
+    "similarity_score": "11.9%",
+    "skill_match_score": "0.0%",
+    "matched_skills": [],
+    "missing_skills": [
+      "ccna certification",
+      "cisco",
+      "communication",
+      "cybersecurity",
+      "dhcp",
+      "dns",
+      "firewalls",
+      "linux",
+      "networking",
+      "routing",
+      "switching",
+      "tcp/ip",
+      "teamwork",
+      "vpn",
+      "windows server"
+    ],
+    "stats": {
+      "jd_skills_total": 15,
+      "resume_skills_total": 24,
+      "matched_count": 0,
+      "missing_count": 15
+    }
+  },
+  "66832845.pdf": {
+    "filename": "66832845.pdf",
+    "similarity_score": "11.6%",
+    "skill_match_score": "13.3%",
+    "matched_skills": [
+      "linux",
+      "windows server"
+    ],
+    "missing_skills": [
+      "ccna certification",
+      "cisco",
+      "communication",
+      "cybersecurity",
+      "dhcp",
+      "dns",
+      "firewalls",
+      "networking",
+      "routing",
+      "switching",
+      "tcp/ip",
+      "teamwork",
+      "vpn"
+    ],
+    "stats": {
+      "jd_skills_total": 15,
+      "resume_skills_total": 37,
+      "matched_count": 2,
+      "missing_count": 13
+    }
+  },
+  "57002858.pdf": {
+    "filename": "57002858.pdf",
+    "similarity_score": "11.1%",
+    "skill_match_score": "0.0%",
+    "matched_skills": [],
+    "missing_skills": [
+      "ccna certification",
+      "cisco",
+      "communication",
+      "cybersecurity",
+      "dhcp",
+      "dns",
+      "firewalls",
+      "linux",
+      "networking",
+      "routing",
+      "switching",
+      "tcp/ip",
+      "teamwork",
+      "vpn",
+      "windows server"
+    ],
+    "stats": {
+      "jd_skills_total": 15,
+      "resume_skills_total": 48,
+      "matched_count": 0,
+      "missing_count": 15
+    }
+  },
+  "10089434.pdf": {
+    "filename": "10089434.pdf",
+    "similarity_score": "10.9%",
+    "skill_match_score": "0.0%",
+    "matched_skills": [],
+    "missing_skills": [
+      "ccna certification",
+      "cisco",
+      "communication",
+      "cybersecurity",
+      "dhcp",
+      "dns",
+      "firewalls",
+      "linux",
+      "networking",
+      "routing",
+      "switching",
+      "tcp/ip",
+      "teamwork",
+      "vpn",
+      "windows server"
+    ],
+    "stats": {
+      "jd_skills_total": 15,
+      "resume_skills_total": 37,
+      "matched_count": 0,
+      "missing_count": 15
+    }
+  },
+  "24913648.pdf": {
+    "filename": "24913648.pdf",
+    "similarity_score": "10.8%",
+    "skill_match_score": "0.0%",
+    "matched_skills": [],
+    "missing_skills": [
+      "ccna certification",
+      "cisco",
+      "communication",
+      "cybersecurity",
+      "dhcp",
+      "dns",
+      "firewalls",
+      "linux",
+      "networking",
+      "routing",
+      "switching",
+      "tcp/ip",
+      "teamwork",
+      "vpn",
+      "windows server"
+    ],
+    "stats": {
+      "jd_skills_total": 15,
+      "resume_skills_total": 11,
+      "matched_count": 0,
+      "missing_count": 15
+    }
+  },
+  "38753827.pdf": {
+    "filename": "38753827.pdf",
+    "similarity_score": "10.6%",
+    "skill_match_score": "0.0%",
+    "matched_skills": [],
+    "missing_skills": [
+      "ccna certification",
+      "cisco",
+      "communication",
+      "cybersecurity",
+      "dhcp",
+      "dns",
+      "firewalls",
+      "linux",
+      "networking",
+      "routing",
+      "switching",
+      "tcp/ip",
+      "teamwork",
+      "vpn",
+      "windows server"
+    ],
+    "stats": {
+      "jd_skills_total": 15,
+      "resume_skills_total": 34,
+      "matched_count": 0,
+      "missing_count": 15
+    }
+  },
+  "10641230.pdf": {
+    "filename": "10641230.pdf",
+    "similarity_score": "10.6%",
+    "skill_match_score": "0.0%",
+    "matched_skills": [],
+    "missing_skills": [
+      "ccna certification",
+      "cisco",
+      "communication",
+      "cybersecurity",
+      "dhcp",
+      "dns",
+      "firewalls",
+      "linux",
+      "networking",
+      "routing",
+      "switching",
+      "tcp/ip",
+      "teamwork",
+      "vpn",
+      "windows server"
+    ],
+    "stats": {
+      "jd_skills_total": 15,
+      "resume_skills_total": 82,
+      "matched_count": 0,
+      "missing_count": 15
+    }
+  },
+  "18301617.pdf": {
+    "filename": "18301617.pdf",
+    "similarity_score": "9.5%",
+    "skill_match_score": "6.7%",
+    "matched_skills": [
+      "cisco"
+    ],
+    "missing_skills": [
+      "ccna certification",
+      "communication",
+      "cybersecurity",
+      "dhcp",
+      "dns",
+      "firewalls",
+      "linux",
+      "networking",
+      "routing",
+      "switching",
+      "tcp/ip",
+      "teamwork",
+      "vpn",
+      "windows server"
+    ],
+    "stats": {
+      "jd_skills_total": 15,
+      "resume_skills_total": 39,
+      "matched_count": 1,
+      "missing_count": 14
+    }
+  },
+  "11584809.pdf": {
+    "filename": "11584809.pdf",
+    "similarity_score": "9.2%",
+    "skill_match_score": "0.0%",
+    "matched_skills": [],
+    "missing_skills": [
+      "ccna certification",
+      "cisco",
+      "communication",
+      "cybersecurity",
+      "dhcp",
+      "dns",
+      "firewalls",
+      "linux",
+      "networking",
+      "routing",
+      "switching",
+      "tcp/ip",
+      "teamwork",
+      "vpn",
+      "windows server"
+    ],
+    "stats": {
+      "jd_skills_total": 15,
+      "resume_skills_total": 20,
+      "matched_count": 0,
+      "missing_count": 15
+    }
+  },
+  "39413067.pdf": {
+    "filename": "39413067.pdf",
+    "similarity_score": "9.2%",
+    "skill_match_score": "0.0%",
+    "matched_skills": [],
+    "missing_skills": [
+      "ccna certification",
+      "cisco",
+      "communication",
+      "cybersecurity",
+      "dhcp",
+      "dns",
+      "firewalls",
+      "linux",
+      "networking",
+      "routing",
+      "switching",
+      "tcp/ip",
+      "teamwork",
+      "vpn",
+      "windows server"
+    ],
+    "stats": {
+      "jd_skills_total": 15,
+      "resume_skills_total": 31,
+      "matched_count": 0,
+      "missing_count": 15
+    }
+  },
+  "27058381.pdf": {
+    "filename": "27058381.pdf",
+    "similarity_score": "8.8%",
+    "skill_match_score": "0.0%",
+    "matched_skills": [],
+    "missing_skills": [
+      "ccna certification",
+      "cisco",
+      "communication",
+      "cybersecurity",
+      "dhcp",
+      "dns",
+      "firewalls",
+      "linux",
+      "networking",
+      "routing",
+      "switching",
+      "tcp/ip",
+      "teamwork",
+      "vpn",
+      "windows server"
+    ],
+    "stats": {
+      "jd_skills_total": 15,
+      "resume_skills_total": 21,
+      "matched_count": 0,
+      "missing_count": 15
+    }
+  },
+  "22450718.pdf": {
+    "filename": "22450718.pdf",
+    "similarity_score": "8.6%",
+    "skill_match_score": "6.7%",
+    "matched_skills": [
+      "linux"
+    ],
+    "missing_skills": [
+      "ccna certification",
+      "cisco",
+      "communication",
+      "cybersecurity",
+      "dhcp",
+      "dns",
+      "firewalls",
+      "networking",
+      "routing",
+      "switching",
+      "tcp/ip",
+      "teamwork",
+      "vpn",
+      "windows server"
+    ],
+    "stats": {
+      "jd_skills_total": 15,
+      "resume_skills_total": 31,
+      "matched_count": 1,
+      "missing_count": 14
+    }
+  },
+  "11580408.pdf": {
+    "filename": "11580408.pdf",
+    "similarity_score": "8.0%",
+    "skill_match_score": "0.0%",
+    "matched_skills": [],
+    "missing_skills": [
+      "ccna certification",
+      "cisco",
+      "communication",
+      "cybersecurity",
+      "dhcp",
+      "dns",
+      "firewalls",
+      "linux",
+      "networking",
+      "routing",
+      "switching",
+      "tcp/ip",
+      "teamwork",
+      "vpn",
+      "windows server"
+    ],
+    "stats": {
+      "jd_skills_total": 15,
+      "resume_skills_total": 23,
+      "matched_count": 0,
+      "missing_count": 15
+    }
+  },
+  "26768723.pdf": {
+    "filename": "26768723.pdf",
+    "similarity_score": "7.8%",
+    "skill_match_score": "0.0%",
+    "matched_skills": [],
+    "missing_skills": [
+      "ccna certification",
+      "cisco",
+      "communication",
+      "cybersecurity",
+      "dhcp",
+      "dns",
+      "firewalls",
+      "linux",
+      "networking",
+      "routing",
+      "switching",
+      "tcp/ip",
+      "teamwork",
+      "vpn",
+      "windows server"
+    ],
+    "stats": {
+      "jd_skills_total": 15,
+      "resume_skills_total": 16,
+      "matched_count": 0,
+      "missing_count": 15
+    }
+  },
+  "46260230.pdf": {
+    "filename": "46260230.pdf",
+    "similarity_score": "7.4%",
+    "skill_match_score": "0.0%",
+    "matched_skills": [],
+    "missing_skills": [
+      "ccna certification",
+      "cisco",
+      "communication",
+      "cybersecurity",
+      "dhcp",
+      "dns",
+      "firewalls",
+      "linux",
+      "networking",
+      "routing",
+      "switching",
+      "tcp/ip",
+      "teamwork",
+      "vpn",
+      "windows server"
+    ],
+    "stats": {
+      "jd_skills_total": 15,
+      "resume_skills_total": 38,
+      "matched_count": 0,
+      "missing_count": 15
+    }
+  },
+  "36856210.pdf": {
+    "filename": "36856210.pdf",
+    "similarity_score": "7.3%",
+    "skill_match_score": "0.0%",
+    "matched_skills": [],
+    "missing_skills": [
+      "ccna certification",
+      "cisco",
+      "communication",
+      "cybersecurity",
+      "dhcp",
+      "dns",
+      "firewalls",
+      "linux",
+      "networking",
+      "routing",
+      "switching",
+      "tcp/ip",
+      "teamwork",
+      "vpn",
+      "windows server"
+    ],
+    "stats": {
+      "jd_skills_total": 15,
+      "resume_skills_total": 18,
+      "matched_count": 0,
+      "missing_count": 15
+    }
+  },
+  "24889109.pdf": {
+    "filename": "24889109.pdf",
+    "similarity_score": "7.0%",
+    "skill_match_score": "26.7%",
+    "matched_skills": [
+      "cisco",
+      "firewalls",
+      "tcp/ip",
+      "vpn"
+    ],
+    "missing_skills": [
+      "ccna certification",
+      "communication",
+      "cybersecurity",
+      "dhcp",
+      "dns",
+      "linux",
+      "networking",
+      "routing",
+      "switching",
+      "teamwork",
+      "windows server"
+    ],
+    "stats": {
+      "jd_skills_total": 15,
+      "resume_skills_total": 29,
+      "matched_count": 4,
+      "missing_count": 11
+    }
+  },
+  "20408458.pdf": {
+    "filename": "20408458.pdf",
+    "similarity_score": "7.0%",
+    "skill_match_score": "6.7%",
+    "matched_skills": [
+      "communication"
+    ],
+    "missing_skills": [
+      "ccna certification",
+      "cisco",
+      "cybersecurity",
+      "dhcp",
+      "dns",
+      "firewalls",
+      "linux",
+      "networking",
+      "routing",
+      "switching",
+      "tcp/ip",
+      "teamwork",
+      "vpn",
+      "windows server"
+    ],
+    "stats": {
+      "jd_skills_total": 15,
+      "resume_skills_total": 34,
+      "matched_count": 1,
+      "missing_count": 14
+    }
+  },
+  "27295996.pdf": {
+    "filename": "27295996.pdf",
+    "similarity_score": "6.9%",
+    "skill_match_score": "6.7%",
+    "matched_skills": [
+      "communication"
+    ],
+    "missing_skills": [
+      "ccna certification",
+      "cisco",
+      "cybersecurity",
+      "dhcp",
+      "dns",
+      "firewalls",
+      "linux",
+      "networking",
+      "routing",
+      "switching",
+      "tcp/ip",
+      "teamwork",
+      "vpn",
+      "windows server"
+    ],
+    "stats": {
+      "jd_skills_total": 15,
+      "resume_skills_total": 33,
+      "matched_count": 1,
+      "missing_count": 14
+    }
+  },
+  "20237244.pdf": {
+    "filename": "20237244.pdf",
+    "similarity_score": "6.9%",
+    "skill_match_score": "13.3%",
+    "matched_skills": [
+      "firewalls",
+      "linux"
+    ],
+    "missing_skills": [
+      "ccna certification",
+      "cisco",
+      "communication",
+      "cybersecurity",
+      "dhcp",
+      "dns",
+      "networking",
+      "routing",
+      "switching",
+      "tcp/ip",
+      "teamwork",
+      "vpn",
+      "windows server"
+    ],
+    "stats": {
+      "jd_skills_total": 15,
+      "resume_skills_total": 16,
+      "matched_count": 2,
+      "missing_count": 13
+    }
+  },
+  "19850482.pdf": {
+    "filename": "19850482.pdf",
+    "similarity_score": "6.7%",
+    "skill_match_score": "0.0%",
+    "matched_skills": [],
+    "missing_skills": [
+      "ccna certification",
+      "cisco",
+      "communication",
+      "cybersecurity",
+      "dhcp",
+      "dns",
+      "firewalls",
+      "linux",
+      "networking",
+      "routing",
+      "switching",
+      "tcp/ip",
+      "teamwork",
+      "vpn",
+      "windows server"
+    ],
+    "stats": {
+      "jd_skills_total": 15,
+      "resume_skills_total": 44,
+      "matched_count": 0,
+      "missing_count": 15
+    }
+  },
+  "26480367.pdf": {
+    "filename": "26480367.pdf",
+    "similarity_score": "6.6%",
+    "skill_match_score": "6.7%",
+    "matched_skills": [
+      "tcp/ip"
+    ],
+    "missing_skills": [
+      "ccna certification",
+      "cisco",
+      "communication",
+      "cybersecurity",
+      "dhcp",
+      "dns",
+      "firewalls",
+      "linux",
+      "networking",
+      "routing",
+      "switching",
+      "teamwork",
+      "vpn",
+      "windows server"
+    ],
+    "stats": {
+      "jd_skills_total": 15,
+      "resume_skills_total": 18,
+      "matched_count": 1,
+      "missing_count": 14
+    }
+  },
+  "33241454.pdf": {
+    "filename": "33241454.pdf",
+    "similarity_score": "6.6%",
+    "skill_match_score": "0.0%",
+    "matched_skills": [],
+    "missing_skills": [
+      "ccna certification",
+      "cisco",
+      "communication",
+      "cybersecurity",
+      "dhcp",
+      "dns",
+      "firewalls",
+      "linux",
+      "networking",
+      "routing",
+      "switching",
+      "tcp/ip",
+      "teamwork",
+      "vpn",
+      "windows server"
+    ],
+    "stats": {
+      "jd_skills_total": 15,
+      "resume_skills_total": 20,
+      "matched_count": 0,
+      "missing_count": 15
+    }
+  },
+  "36434348.pdf": {
+    "filename": "36434348.pdf",
+    "similarity_score": "6.5%",
+    "skill_match_score": "0.0%",
+    "matched_skills": [],
+    "missing_skills": [
+      "ccna certification",
+      "cisco",
+      "communication",
+      "cybersecurity",
+      "dhcp",
+      "dns",
+      "firewalls",
+      "linux",
+      "networking",
+      "routing",
+      "switching",
+      "tcp/ip",
+      "teamwork",
+      "vpn",
+      "windows server"
+    ],
+    "stats": {
+      "jd_skills_total": 15,
+      "resume_skills_total": 40,
+      "matched_count": 0,
+      "missing_count": 15
+    }
+  },
+  "15802627.pdf": {
+    "filename": "15802627.pdf",
+    "similarity_score": "6.3%",
+    "skill_match_score": "0.0%",
+    "matched_skills": [],
+    "missing_skills": [
+      "ccna certification",
+      "cisco",
+      "communication",
+      "cybersecurity",
+      "dhcp",
+      "dns",
+      "firewalls",
+      "linux",
+      "networking",
+      "routing",
+      "switching",
+      "tcp/ip",
+      "teamwork",
+      "vpn",
+      "windows server"
+    ],
+    "stats": {
+      "jd_skills_total": 15,
+      "resume_skills_total": 14,
+      "matched_count": 0,
+      "missing_count": 15
+    }
+  },
+  "28126340.pdf": {
+    "filename": "28126340.pdf",
+    "similarity_score": "6.3%",
+    "skill_match_score": "0.0%",
+    "matched_skills": [],
+    "missing_skills": [
+      "ccna certification",
+      "cisco",
+      "communication",
+      "cybersecurity",
+      "dhcp",
+      "dns",
+      "firewalls",
+      "linux",
+      "networking",
+      "routing",
+      "switching",
+      "tcp/ip",
+      "teamwork",
+      "vpn",
+      "windows server"
+    ],
+    "stats": {
+      "jd_skills_total": 15,
+      "resume_skills_total": 0,
+      "matched_count": 0,
+      "missing_count": 15
+    }
+  },
+  "18176523.pdf": {
+    "filename": "18176523.pdf",
+    "similarity_score": "6.3%",
+    "skill_match_score": "0.0%",
+    "matched_skills": [],
+    "missing_skills": [
+      "ccna certification",
+      "cisco",
+      "communication",
+      "cybersecurity",
+      "dhcp",
+      "dns",
+      "firewalls",
+      "linux",
+      "networking",
+      "routing",
+      "switching",
+      "tcp/ip",
+      "teamwork",
+      "vpn",
+      "windows server"
+    ],
+    "stats": {
+      "jd_skills_total": 15,
+      "resume_skills_total": 34,
+      "matched_count": 0,
+      "missing_count": 15
+    }
+  },
+  "21283365.pdf": {
+    "filename": "21283365.pdf",
+    "similarity_score": "6.2%",
+    "skill_match_score": "0.0%",
+    "matched_skills": [],
+    "missing_skills": [
+      "ccna certification",
+      "cisco",
+      "communication",
+      "cybersecurity",
+      "dhcp",
+      "dns",
+      "firewalls",
+      "linux",
+      "networking",
+      "routing",
+      "switching",
+      "tcp/ip",
+      "teamwork",
+      "vpn",
+      "windows server"
+    ],
+    "stats": {
+      "jd_skills_total": 15,
+      "resume_skills_total": 15,
+      "matched_count": 0,
+      "missing_count": 15
+    }
+  },
+  "10247517.pdf": {
+    "filename": "10247517.pdf",
+    "similarity_score": "6.1%",
+    "skill_match_score": "6.7%",
+    "matched_skills": [
+      "communication"
+    ],
+    "missing_skills": [
+      "ccna certification",
+      "cisco",
+      "cybersecurity",
+      "dhcp",
+      "dns",
+      "firewalls",
+      "linux",
+      "networking",
+      "routing",
+      "switching",
+      "tcp/ip",
+      "teamwork",
+      "vpn",
+      "windows server"
+    ],
+    "stats": {
+      "jd_skills_total": 15,
+      "resume_skills_total": 23,
+      "matched_count": 1,
+      "missing_count": 14
+    }
+  },
+  "28672970.pdf": {
+    "filename": "28672970.pdf",
+    "similarity_score": "6.0%",
+    "skill_match_score": "0.0%",
+    "matched_skills": [],
+    "missing_skills": [
+      "ccna certification",
+      "cisco",
+      "communication",
+      "cybersecurity",
+      "dhcp",
+      "dns",
+      "firewalls",
+      "linux",
+      "networking",
+      "routing",
+      "switching",
+      "tcp/ip",
+      "teamwork",
+      "vpn",
+      "windows server"
+    ],
+    "stats": {
+      "jd_skills_total": 15,
+      "resume_skills_total": 9,
+      "matched_count": 0,
+      "missing_count": 15
+    }
+  },
+  "10553553.pdf": {
+    "filename": "10553553.pdf",
+    "similarity_score": "6.0%",
+    "skill_match_score": "0.0%",
+    "matched_skills": [],
+    "missing_skills": [
+      "ccna certification",
+      "cisco",
+      "communication",
+      "cybersecurity",
+      "dhcp",
+      "dns",
+      "firewalls",
+      "linux",
+      "networking",
+      "routing",
+      "switching",
+      "tcp/ip",
+      "teamwork",
+      "vpn",
+      "windows server"
+    ],
+    "stats": {
+      "jd_skills_total": 15,
+      "resume_skills_total": 30,
+      "matched_count": 0,
+      "missing_count": 15
+    }
+  },
+  "15791766.pdf": {
+    "filename": "15791766.pdf",
+    "similarity_score": "6.0%",
+    "skill_match_score": "6.7%",
+    "matched_skills": [
+      "vpn"
+    ],
+    "missing_skills": [
+      "ccna certification",
+      "cisco",
+      "communication",
+      "cybersecurity",
+      "dhcp",
+      "dns",
+      "firewalls",
+      "linux",
+      "networking",
+      "routing",
+      "switching",
+      "tcp/ip",
+      "teamwork",
+      "windows server"
+    ],
+    "stats": {
+      "jd_skills_total": 15,
+      "resume_skills_total": 27,
+      "matched_count": 1,
+      "missing_count": 14
+    }
+  },
+  "92069209.pdf": {
+    "filename": "92069209.pdf",
+    "similarity_score": "5.6%",
+    "skill_match_score": "0.0%",
+    "matched_skills": [],
+    "missing_skills": [
+      "ccna certification",
+      "cisco",
+      "communication",
+      "cybersecurity",
+      "dhcp",
+      "dns",
+      "firewalls",
+      "linux",
+      "networking",
+      "routing",
+      "switching",
+      "tcp/ip",
+      "teamwork",
+      "vpn",
+      "windows server"
+    ],
+    "stats": {
+      "jd_skills_total": 15,
+      "resume_skills_total": 14,
+      "matched_count": 0,
+      "missing_count": 15
+    }
+  },
+  "13385306.pdf": {
+    "filename": "13385306.pdf",
+    "similarity_score": "5.6%",
+    "skill_match_score": "0.0%",
+    "matched_skills": [],
+    "missing_skills": [
+      "ccna certification",
+      "cisco",
+      "communication",
+      "cybersecurity",
+      "dhcp",
+      "dns",
+      "firewalls",
+      "linux",
+      "networking",
+      "routing",
+      "switching",
+      "tcp/ip",
+      "teamwork",
+      "vpn",
+      "windows server"
+    ],
+    "stats": {
+      "jd_skills_total": 15,
+      "resume_skills_total": 35,
+      "matched_count": 0,
+      "missing_count": 15
+    }
+  },
+  "90867631.pdf": {
+    "filename": "90867631.pdf",
+    "similarity_score": "5.5%",
+    "skill_match_score": "0.0%",
+    "matched_skills": [],
+    "missing_skills": [
+      "ccna certification",
+      "cisco",
+      "communication",
+      "cybersecurity",
+      "dhcp",
+      "dns",
+      "firewalls",
+      "linux",
+      "networking",
+      "routing",
+      "switching",
+      "tcp/ip",
+      "teamwork",
+      "vpn",
+      "windows server"
+    ],
+    "stats": {
+      "jd_skills_total": 15,
+      "resume_skills_total": 24,
+      "matched_count": 0,
+      "missing_count": 15
+    }
+  },
+  "52246737.pdf": {
+    "filename": "52246737.pdf",
+    "similarity_score": "5.3%",
+    "skill_match_score": "0.0%",
+    "matched_skills": [],
+    "missing_skills": [
+      "ccna certification",
+      "cisco",
+      "communication",
+      "cybersecurity",
+      "dhcp",
+      "dns",
+      "firewalls",
+      "linux",
+      "networking",
+      "routing",
+      "switching",
+      "tcp/ip",
+      "teamwork",
+      "vpn",
+      "windows server"
+    ],
+    "stats": {
+      "jd_skills_total": 15,
+      "resume_skills_total": 14,
+      "matched_count": 0,
+      "missing_count": 15
+    }
+  },
+  "81761658.pdf": {
+    "filename": "81761658.pdf",
+    "similarity_score": "5.3%",
+    "skill_match_score": "0.0%",
+    "matched_skills": [],
+    "missing_skills": [
+      "ccna certification",
+      "cisco",
+      "communication",
+      "cybersecurity",
+      "dhcp",
+      "dns",
+      "firewalls",
+      "linux",
+      "networking",
+      "routing",
+      "switching",
+      "tcp/ip",
+      "teamwork",
+      "vpn",
+      "windows server"
+    ],
+    "stats": {
+      "jd_skills_total": 15,
+      "resume_skills_total": 31,
+      "matched_count": 0,
+      "missing_count": 15
+    }
+  },
+  "51639418.pdf": {
+    "filename": "51639418.pdf",
+    "similarity_score": "5.3%",
+    "skill_match_score": "6.7%",
+    "matched_skills": [
+      "cisco"
+    ],
+    "missing_skills": [
+      "ccna certification",
+      "communication",
+      "cybersecurity",
+      "dhcp",
+      "dns",
+      "firewalls",
+      "linux",
+      "networking",
+      "routing",
+      "switching",
+      "tcp/ip",
+      "teamwork",
+      "vpn",
+      "windows server"
+    ],
+    "stats": {
+      "jd_skills_total": 15,
+      "resume_skills_total": 32,
+      "matched_count": 1,
+      "missing_count": 14
+    }
+  },
+  "23864648.pdf": {
+    "filename": "23864648.pdf",
+    "similarity_score": "5.2%",
+    "skill_match_score": "0.0%",
+    "matched_skills": [],
+    "missing_skills": [
+      "ccna certification",
+      "cisco",
+      "communication",
+      "cybersecurity",
+      "dhcp",
+      "dns",
+      "firewalls",
+      "linux",
+      "networking",
+      "routing",
+      "switching",
+      "tcp/ip",
+      "teamwork",
+      "vpn",
+      "windows server"
+    ],
+    "stats": {
+      "jd_skills_total": 15,
+      "resume_skills_total": 16,
+      "matched_count": 0,
+      "missing_count": 15
+    }
+  },
+  "37764298.pdf": {
+    "filename": "37764298.pdf",
+    "similarity_score": "5.1%",
+    "skill_match_score": "0.0%",
+    "matched_skills": [],
+    "missing_skills": [
+      "ccna certification",
+      "cisco",
+      "communication",
+      "cybersecurity",
+      "dhcp",
+      "dns",
+      "firewalls",
+      "linux",
+      "networking",
+      "routing",
+      "switching",
+      "tcp/ip",
+      "teamwork",
+      "vpn",
+      "windows server"
+    ],
+    "stats": {
+      "jd_skills_total": 15,
+      "resume_skills_total": 46,
+      "matched_count": 0,
+      "missing_count": 15
+    }
+  },
+  "28035460.pdf": {
+    "filename": "28035460.pdf",
+    "similarity_score": "5.1%",
+    "skill_match_score": "0.0%",
+    "matched_skills": [],
+    "missing_skills": [
+      "ccna certification",
+      "cisco",
+      "communication",
+      "cybersecurity",
+      "dhcp",
+      "dns",
+      "firewalls",
+      "linux",
+      "networking",
+      "routing",
+      "switching",
+      "tcp/ip",
+      "teamwork",
+      "vpn",
+      "windows server"
+    ],
+    "stats": {
+      "jd_skills_total": 15,
+      "resume_skills_total": 16,
+      "matched_count": 0,
+      "missing_count": 15
+    }
+  },
+  "30223363.pdf": {
+    "filename": "30223363.pdf",
+    "similarity_score": "5.0%",
+    "skill_match_score": "0.0%",
+    "matched_skills": [],
+    "missing_skills": [
+      "ccna certification",
+      "cisco",
+      "communication",
+      "cybersecurity",
+      "dhcp",
+      "dns",
+      "firewalls",
+      "linux",
+      "networking",
+      "routing",
+      "switching",
+      "tcp/ip",
+      "teamwork",
+      "vpn",
+      "windows server"
+    ],
+    "stats": {
+      "jd_skills_total": 15,
+      "resume_skills_total": 28,
+      "matched_count": 0,
+      "missing_count": 15
+    }
+  },
+  "27372171.pdf": {
+    "filename": "27372171.pdf",
+    "similarity_score": "4.8%",
+    "skill_match_score": "0.0%",
+    "matched_skills": [],
+    "missing_skills": [
+      "ccna certification",
+      "cisco",
+      "communication",
+      "cybersecurity",
+      "dhcp",
+      "dns",
+      "firewalls",
+      "linux",
+      "networking",
+      "routing",
+      "switching",
+      "tcp/ip",
+      "teamwork",
+      "vpn",
+      "windows server"
+    ],
+    "stats": {
+      "jd_skills_total": 15,
+      "resume_skills_total": 32,
+      "matched_count": 0,
+      "missing_count": 15
+    }
+  },
+  "51363762.pdf": {
+    "filename": "51363762.pdf",
+    "similarity_score": "4.8%",
+    "skill_match_score": "0.0%",
+    "matched_skills": [],
+    "missing_skills": [
+      "ccna certification",
+      "cisco",
+      "communication",
+      "cybersecurity",
+      "dhcp",
+      "dns",
+      "firewalls",
+      "linux",
+      "networking",
+      "routing",
+      "switching",
+      "tcp/ip",
+      "teamwork",
+      "vpn",
+      "windows server"
+    ],
+    "stats": {
+      "jd_skills_total": 15,
+      "resume_skills_total": 16,
+      "matched_count": 0,
+      "missing_count": 15
+    }
+  },
+  "91635250.pdf": {
+    "filename": "91635250.pdf",
+    "similarity_score": "4.8%",
+    "skill_match_score": "6.7%",
+    "matched_skills": [
+      "teamwork"
+    ],
+    "missing_skills": [
+      "ccna certification",
+      "cisco",
+      "communication",
+      "cybersecurity",
+      "dhcp",
+      "dns",
+      "firewalls",
+      "linux",
+      "networking",
+      "routing",
+      "switching",
+      "tcp/ip",
+      "vpn",
+      "windows server"
+    ],
+    "stats": {
+      "jd_skills_total": 15,
+      "resume_skills_total": 19,
+      "matched_count": 1,
+      "missing_count": 14
+    }
+  },
+  "12045067.pdf": {
+    "filename": "12045067.pdf",
+    "similarity_score": "4.4%",
+    "skill_match_score": "0.0%",
+    "matched_skills": [],
+    "missing_skills": [
+      "ccna certification",
+      "cisco",
+      "communication",
+      "cybersecurity",
+      "dhcp",
+      "dns",
+      "firewalls",
+      "linux",
+      "networking",
+      "routing",
+      "switching",
+      "tcp/ip",
+      "teamwork",
+      "vpn",
+      "windows server"
+    ],
+    "stats": {
+      "jd_skills_total": 15,
+      "resume_skills_total": 19,
+      "matched_count": 0,
+      "missing_count": 15
+    }
+  },
+  "25959103.pdf": {
+    "filename": "25959103.pdf",
+    "similarity_score": "4.3%",
+    "skill_match_score": "0.0%",
+    "matched_skills": [],
+    "missing_skills": [
+      "ccna certification",
+      "cisco",
+      "communication",
+      "cybersecurity",
+      "dhcp",
+      "dns",
+      "firewalls",
+      "linux",
+      "networking",
+      "routing",
+      "switching",
+      "tcp/ip",
+      "teamwork",
+      "vpn",
+      "windows server"
+    ],
+    "stats": {
+      "jd_skills_total": 15,
+      "resume_skills_total": 17,
+      "matched_count": 0,
+      "missing_count": 15
+    }
+  },
+  "29975124.pdf": {
+    "filename": "29975124.pdf",
+    "similarity_score": "4.3%",
+    "skill_match_score": "0.0%",
+    "matched_skills": [],
+    "missing_skills": [
+      "ccna certification",
+      "cisco",
+      "communication",
+      "cybersecurity",
+      "dhcp",
+      "dns",
+      "firewalls",
+      "linux",
+      "networking",
+      "routing",
+      "switching",
+      "tcp/ip",
+      "teamwork",
+      "vpn",
+      "windows server"
+    ],
+    "stats": {
+      "jd_skills_total": 15,
+      "resume_skills_total": 63,
+      "matched_count": 0,
+      "missing_count": 15
+    }
+  },
+  "15118506.pdf": {
+    "filename": "15118506.pdf",
+    "similarity_score": "4.3%",
+    "skill_match_score": "0.0%",
+    "matched_skills": [],
+    "missing_skills": [
+      "ccna certification",
+      "cisco",
+      "communication",
+      "cybersecurity",
+      "dhcp",
+      "dns",
+      "firewalls",
+      "linux",
+      "networking",
+      "routing",
+      "switching",
+      "tcp/ip",
+      "teamwork",
+      "vpn",
+      "windows server"
+    ],
+    "stats": {
+      "jd_skills_total": 15,
+      "resume_skills_total": 26,
+      "matched_count": 0,
+      "missing_count": 15
+    }
+  },
+  "40018190.pdf": {
+    "filename": "40018190.pdf",
+    "similarity_score": "4.2%",
+    "skill_match_score": "6.7%",
+    "matched_skills": [
+      "teamwork"
+    ],
+    "missing_skills": [
+      "ccna certification",
+      "cisco",
+      "communication",
+      "cybersecurity",
+      "dhcp",
+      "dns",
+      "firewalls",
+      "linux",
+      "networking",
+      "routing",
+      "switching",
+      "tcp/ip",
+      "vpn",
+      "windows server"
+    ],
+    "stats": {
+      "jd_skills_total": 15,
+      "resume_skills_total": 35,
+      "matched_count": 1,
+      "missing_count": 14
+    }
+  },
+  "15297298.pdf": {
+    "filename": "15297298.pdf",
+    "similarity_score": "4.1%",
+    "skill_match_score": "0.0%",
+    "matched_skills": [],
+    "missing_skills": [
+      "ccna certification",
+      "cisco",
+      "communication",
+      "cybersecurity",
+      "dhcp",
+      "dns",
+      "firewalls",
+      "linux",
+      "networking",
+      "routing",
+      "switching",
+      "tcp/ip",
+      "teamwork",
+      "vpn",
+      "windows server"
+    ],
+    "stats": {
+      "jd_skills_total": 15,
+      "resume_skills_total": 24,
+      "matched_count": 0,
+      "missing_count": 15
+    }
+  },
+  "91697974.pdf": {
+    "filename": "91697974.pdf",
+    "similarity_score": "3.7%",
+    "skill_match_score": "0.0%",
+    "matched_skills": [],
+    "missing_skills": [
+      "ccna certification",
+      "cisco",
+      "communication",
+      "cybersecurity",
+      "dhcp",
+      "dns",
+      "firewalls",
+      "linux",
+      "networking",
+      "routing",
+      "switching",
+      "tcp/ip",
+      "teamwork",
+      "vpn",
+      "windows server"
+    ],
+    "stats": {
+      "jd_skills_total": 15,
+      "resume_skills_total": 18,
+      "matched_count": 0,
+      "missing_count": 15
+    }
+  },
+  "11957080.pdf": {
+    "filename": "11957080.pdf",
+    "similarity_score": "3.7%",
+    "skill_match_score": "0.0%",
+    "matched_skills": [],
+    "missing_skills": [
+      "ccna certification",
+      "cisco",
+      "communication",
+      "cybersecurity",
+      "dhcp",
+      "dns",
+      "firewalls",
+      "linux",
+      "networking",
+      "routing",
+      "switching",
+      "tcp/ip",
+      "teamwork",
+      "vpn",
+      "windows server"
+    ],
+    "stats": {
+      "jd_skills_total": 15,
+      "resume_skills_total": 22,
+      "matched_count": 0,
+      "missing_count": 15
+    }
+  },
+  "21780877.pdf": {
+    "filename": "21780877.pdf",
+    "similarity_score": "3.6%",
+    "skill_match_score": "6.7%",
+    "matched_skills": [
+      "communication"
+    ],
+    "missing_skills": [
+      "ccna certification",
+      "cisco",
+      "cybersecurity",
+      "dhcp",
+      "dns",
+      "firewalls",
+      "linux",
+      "networking",
+      "routing",
+      "switching",
+      "tcp/ip",
+      "teamwork",
+      "vpn",
+      "windows server"
+    ],
+    "stats": {
+      "jd_skills_total": 15,
+      "resume_skills_total": 37,
+      "matched_count": 1,
+      "missing_count": 14
+    }
+  },
+  "37242217.pdf": {
+    "filename": "37242217.pdf",
+    "similarity_score": "3.6%",
+    "skill_match_score": "13.3%",
+    "matched_skills": [
+      "cisco",
+      "communication"
+    ],
+    "missing_skills": [
+      "ccna certification",
+      "cybersecurity",
+      "dhcp",
+      "dns",
+      "firewalls",
+      "linux",
+      "networking",
+      "routing",
+      "switching",
+      "tcp/ip",
+      "teamwork",
+      "vpn",
+      "windows server"
+    ],
+    "stats": {
+      "jd_skills_total": 15,
+      "resume_skills_total": 45,
+      "matched_count": 2,
+      "missing_count": 13
+    }
+  },
+  "19796840.pdf": {
+    "filename": "19796840.pdf",
+    "similarity_score": "3.5%",
+    "skill_match_score": "0.0%",
+    "matched_skills": [],
+    "missing_skills": [
+      "ccna certification",
+      "cisco",
+      "communication",
+      "cybersecurity",
+      "dhcp",
+      "dns",
+      "firewalls",
+      "linux",
+      "networking",
+      "routing",
+      "switching",
+      "tcp/ip",
+      "teamwork",
+      "vpn",
+      "windows server"
+    ],
+    "stats": {
+      "jd_skills_total": 15,
+      "resume_skills_total": 45,
+      "matched_count": 0,
+      "missing_count": 15
+    }
+  },
+  "24020470.pdf": {
+    "filename": "24020470.pdf",
+    "similarity_score": "3.5%",
+    "skill_match_score": "0.0%",
+    "matched_skills": [],
+    "missing_skills": [
+      "ccna certification",
+      "cisco",
+      "communication",
+      "cybersecurity",
+      "dhcp",
+      "dns",
+      "firewalls",
+      "linux",
+      "networking",
+      "routing",
+      "switching",
+      "tcp/ip",
+      "teamwork",
+      "vpn",
+      "windows server"
+    ],
+    "stats": {
+      "jd_skills_total": 15,
+      "resume_skills_total": 45,
+      "matched_count": 0,
+      "missing_count": 15
+    }
+  },
+  "12763627.pdf": {
+    "filename": "12763627.pdf",
+    "similarity_score": "3.4%",
+    "skill_match_score": "0.0%",
+    "matched_skills": [],
+    "missing_skills": [
+      "ccna certification",
+      "cisco",
+      "communication",
+      "cybersecurity",
+      "dhcp",
+      "dns",
+      "firewalls",
+      "linux",
+      "networking",
+      "routing",
+      "switching",
+      "tcp/ip",
+      "teamwork",
+      "vpn",
+      "windows server"
+    ],
+    "stats": {
+      "jd_skills_total": 15,
+      "resume_skills_total": 21,
+      "matched_count": 0,
+      "missing_count": 15
+    }
+  },
+  "25905275.pdf": {
+    "filename": "25905275.pdf",
+    "similarity_score": "3.4%",
+    "skill_match_score": "0.0%",
+    "matched_skills": [],
+    "missing_skills": [
+      "ccna certification",
+      "cisco",
+      "communication",
+      "cybersecurity",
+      "dhcp",
+      "dns",
+      "firewalls",
+      "linux",
+      "networking",
+      "routing",
+      "switching",
+      "tcp/ip",
+      "teamwork",
+      "vpn",
+      "windows server"
+    ],
+    "stats": {
+      "jd_skills_total": 15,
+      "resume_skills_total": 15,
+      "matched_count": 0,
+      "missing_count": 15
+    }
+  },
+  "25207620.pdf": {
+    "filename": "25207620.pdf",
+    "similarity_score": "3.4%",
+    "skill_match_score": "6.7%",
+    "matched_skills": [
+      "communication"
+    ],
+    "missing_skills": [
+      "ccna certification",
+      "cisco",
+      "cybersecurity",
+      "dhcp",
+      "dns",
+      "firewalls",
+      "linux",
+      "networking",
+      "routing",
+      "switching",
+      "tcp/ip",
+      "teamwork",
+      "vpn",
+      "windows server"
+    ],
+    "stats": {
+      "jd_skills_total": 15,
+      "resume_skills_total": 34,
+      "matched_count": 1,
+      "missing_count": 14
+    }
+  },
+  "28897981.pdf": {
+    "filename": "28897981.pdf",
+    "similarity_score": "3.4%",
+    "skill_match_score": "0.0%",
+    "matched_skills": [],
+    "missing_skills": [
+      "ccna certification",
+      "cisco",
+      "communication",
+      "cybersecurity",
+      "dhcp",
+      "dns",
+      "firewalls",
+      "linux",
+      "networking",
+      "routing",
+      "switching",
+      "tcp/ip",
+      "teamwork",
+      "vpn",
+      "windows server"
+    ],
+    "stats": {
+      "jd_skills_total": 15,
+      "resume_skills_total": 18,
+      "matched_count": 0,
+      "missing_count": 15
+    }
+  },
+  "20001721.pdf": {
+    "filename": "20001721.pdf",
+    "similarity_score": "3.4%",
+    "skill_match_score": "20.0%",
+    "matched_skills": [
+      "dhcp",
+      "dns",
+      "linux"
+    ],
+    "missing_skills": [
+      "ccna certification",
+      "cisco",
+      "communication",
+      "cybersecurity",
+      "firewalls",
+      "networking",
+      "routing",
+      "switching",
+      "tcp/ip",
+      "teamwork",
+      "vpn",
+      "windows server"
+    ],
+    "stats": {
+      "jd_skills_total": 15,
+      "resume_skills_total": 16,
+      "matched_count": 3,
+      "missing_count": 12
+    }
+  },
+  "10265057.pdf": {
+    "filename": "10265057.pdf",
+    "similarity_score": "3.2%",
+    "skill_match_score": "0.0%",
+    "matched_skills": [],
+    "missing_skills": [
+      "ccna certification",
+      "cisco",
+      "communication",
+      "cybersecurity",
+      "dhcp",
+      "dns",
+      "firewalls",
+      "linux",
+      "networking",
+      "routing",
+      "switching",
+      "tcp/ip",
+      "teamwork",
+      "vpn",
+      "windows server"
+    ],
+    "stats": {
+      "jd_skills_total": 15,
+      "resume_skills_total": 33,
+      "matched_count": 0,
+      "missing_count": 15
+    }
+  },
+  "26801767.pdf": {
+    "filename": "26801767.pdf",
+    "similarity_score": "3.0%",
+    "skill_match_score": "0.0%",
+    "matched_skills": [],
+    "missing_skills": [
+      "ccna certification",
+      "cisco",
+      "communication",
+      "cybersecurity",
+      "dhcp",
+      "dns",
+      "firewalls",
+      "linux",
+      "networking",
+      "routing",
+      "switching",
+      "tcp/ip",
+      "teamwork",
+      "vpn",
+      "windows server"
+    ],
+    "stats": {
+      "jd_skills_total": 15,
+      "resume_skills_total": 6,
+      "matched_count": 0,
+      "missing_count": 15
+    }
+  },
+  "17111768.pdf": {
+    "filename": "17111768.pdf",
+    "similarity_score": "2.9%",
+    "skill_match_score": "0.0%",
+    "matched_skills": [],
+    "missing_skills": [
+      "ccna certification",
+      "cisco",
+      "communication",
+      "cybersecurity",
+      "dhcp",
+      "dns",
+      "firewalls",
+      "linux",
+      "networking",
+      "routing",
+      "switching",
+      "tcp/ip",
+      "teamwork",
+      "vpn",
+      "windows server"
+    ],
+    "stats": {
+      "jd_skills_total": 15,
+      "resume_skills_total": 8,
+      "matched_count": 0,
+      "missing_count": 15
+    }
+  },
+  "10840430.pdf": {
+    "filename": "10840430.pdf",
+    "similarity_score": "2.8%",
+    "skill_match_score": "0.0%",
+    "matched_skills": [],
+    "missing_skills": [
+      "ccna certification",
+      "cisco",
+      "communication",
+      "cybersecurity",
+      "dhcp",
+      "dns",
+      "firewalls",
+      "linux",
+      "networking",
+      "routing",
+      "switching",
+      "tcp/ip",
+      "teamwork",
+      "vpn",
+      "windows server"
+    ],
+    "stats": {
+      "jd_skills_total": 15,
+      "resume_skills_total": 28,
+      "matched_count": 0,
+      "missing_count": 15
+    }
+  },
+  "12635195.pdf": {
+    "filename": "12635195.pdf",
+    "similarity_score": "2.8%",
+    "skill_match_score": "6.7%",
+    "matched_skills": [
+      "cisco"
+    ],
+    "missing_skills": [
+      "ccna certification",
+      "communication",
+      "cybersecurity",
+      "dhcp",
+      "dns",
+      "firewalls",
+      "linux",
+      "networking",
+      "routing",
+      "switching",
+      "tcp/ip",
+      "teamwork",
+      "vpn",
+      "windows server"
+    ],
+    "stats": {
+      "jd_skills_total": 15,
+      "resume_skills_total": 35,
+      "matched_count": 1,
+      "missing_count": 14
+    }
+  },
+  "16186411.pdf": {
+    "filename": "16186411.pdf",
+    "similarity_score": "2.8%",
+    "skill_match_score": "13.3%",
+    "matched_skills": [
+      "communication",
+      "teamwork"
+    ],
+    "missing_skills": [
+      "ccna certification",
+      "cisco",
+      "cybersecurity",
+      "dhcp",
+      "dns",
+      "firewalls",
+      "linux",
+      "networking",
+      "routing",
+      "switching",
+      "tcp/ip",
+      "vpn",
+      "windows server"
+    ],
+    "stats": {
+      "jd_skills_total": 15,
+      "resume_skills_total": 30,
+      "matched_count": 2,
+      "missing_count": 13
+    }
+  },
+  "24083609.pdf": {
+    "filename": "24083609.pdf",
+    "similarity_score": "2.6%",
+    "skill_match_score": "0.0%",
+    "matched_skills": [],
+    "missing_skills": [
+      "ccna certification",
+      "cisco",
+      "communication",
+      "cybersecurity",
+      "dhcp",
+      "dns",
+      "firewalls",
+      "linux",
+      "networking",
+      "routing",
+      "switching",
+      "tcp/ip",
+      "teamwork",
+      "vpn",
+      "windows server"
+    ],
+    "stats": {
+      "jd_skills_total": 15,
+      "resume_skills_total": 13,
+      "matched_count": 0,
+      "missing_count": 15
+    }
+  },
+  "26746496.pdf": {
+    "filename": "26746496.pdf",
+    "similarity_score": "2.6%",
+    "skill_match_score": "6.7%",
+    "matched_skills": [
+      "teamwork"
+    ],
+    "missing_skills": [
+      "ccna certification",
+      "cisco",
+      "communication",
+      "cybersecurity",
+      "dhcp",
+      "dns",
+      "firewalls",
+      "linux",
+      "networking",
+      "routing",
+      "switching",
+      "tcp/ip",
+      "vpn",
+      "windows server"
+    ],
+    "stats": {
+      "jd_skills_total": 15,
+      "resume_skills_total": 35,
+      "matched_count": 1,
+      "missing_count": 14
+    }
+  },
+  "10839851.pdf": {
+    "filename": "10839851.pdf",
+    "similarity_score": "2.4%",
+    "skill_match_score": "0.0%",
+    "matched_skills": [],
+    "missing_skills": [
+      "ccna certification",
+      "cisco",
+      "communication",
+      "cybersecurity",
+      "dhcp",
+      "dns",
+      "firewalls",
+      "linux",
+      "networking",
+      "routing",
+      "switching",
+      "tcp/ip",
+      "teamwork",
+      "vpn",
+      "windows server"
+    ],
+    "stats": {
+      "jd_skills_total": 15,
+      "resume_skills_total": 14,
+      "matched_count": 0,
+      "missing_count": 15
+    }
+  },
+  "25990239.pdf": {
+    "filename": "25990239.pdf",
+    "similarity_score": "2.3%",
+    "skill_match_score": "0.0%",
+    "matched_skills": [],
+    "missing_skills": [
+      "ccna certification",
+      "cisco",
+      "communication",
+      "cybersecurity",
+      "dhcp",
+      "dns",
+      "firewalls",
+      "linux",
+      "networking",
+      "routing",
+      "switching",
+      "tcp/ip",
+      "teamwork",
+      "vpn",
+      "windows server"
+    ],
+    "stats": {
+      "jd_skills_total": 15,
+      "resume_skills_total": 49,
+      "matched_count": 0,
+      "missing_count": 15
+    }
+  },
+  "64017585.pdf": {
+    "filename": "64017585.pdf",
+    "similarity_score": "2.3%",
+    "skill_match_score": "6.7%",
+    "matched_skills": [
+      "linux"
+    ],
+    "missing_skills": [
+      "ccna certification",
+      "cisco",
+      "communication",
+      "cybersecurity",
+      "dhcp",
+      "dns",
+      "firewalls",
+      "networking",
+      "routing",
+      "switching",
+      "tcp/ip",
+      "teamwork",
+      "vpn",
+      "windows server"
+    ],
+    "stats": {
+      "jd_skills_total": 15,
+      "resume_skills_total": 14,
+      "matched_count": 1,
+      "missing_count": 14
+    }
+  },
+  "32959732.pdf": {
+    "filename": "32959732.pdf",
+    "similarity_score": "2.3%",
+    "skill_match_score": "0.0%",
+    "matched_skills": [],
+    "missing_skills": [
+      "ccna certification",
+      "cisco",
+      "communication",
+      "cybersecurity",
+      "dhcp",
+      "dns",
+      "firewalls",
+      "linux",
+      "networking",
+      "routing",
+      "switching",
+      "tcp/ip",
+      "teamwork",
+      "vpn",
+      "windows server"
+    ],
+    "stats": {
+      "jd_skills_total": 15,
+      "resume_skills_total": 20,
+      "matched_count": 0,
+      "missing_count": 15
+    }
+  },
+  "13405733.pdf": {
+    "filename": "13405733.pdf",
+    "similarity_score": "2.3%",
+    "skill_match_score": "0.0%",
+    "matched_skills": [],
+    "missing_skills": [
+      "ccna certification",
+      "cisco",
+      "communication",
+      "cybersecurity",
+      "dhcp",
+      "dns",
+      "firewalls",
+      "linux",
+      "networking",
+      "routing",
+      "switching",
+      "tcp/ip",
+      "teamwork",
+      "vpn",
+      "windows server"
+    ],
+    "stats": {
+      "jd_skills_total": 15,
+      "resume_skills_total": 24,
+      "matched_count": 0,
+      "missing_count": 15
+    }
+  },
+  "41344156.pdf": {
+    "filename": "41344156.pdf",
+    "similarity_score": "1.9%",
+    "skill_match_score": "6.7%",
+    "matched_skills": [
+      "communication"
+    ],
+    "missing_skills": [
+      "ccna certification",
+      "cisco",
+      "cybersecurity",
+      "dhcp",
+      "dns",
+      "firewalls",
+      "linux",
+      "networking",
+      "routing",
+      "switching",
+      "tcp/ip",
+      "teamwork",
+      "vpn",
+      "windows server"
+    ],
+    "stats": {
+      "jd_skills_total": 15,
+      "resume_skills_total": 20,
+      "matched_count": 1,
+      "missing_count": 14
+    }
+  },
+  "12334140.pdf": {
+    "filename": "12334140.pdf",
+    "similarity_score": "1.9%",
+    "skill_match_score": "0.0%",
+    "matched_skills": [],
+    "missing_skills": [
+      "ccna certification",
+      "cisco",
+      "communication",
+      "cybersecurity",
+      "dhcp",
+      "dns",
+      "firewalls",
+      "linux",
+      "networking",
+      "routing",
+      "switching",
+      "tcp/ip",
+      "teamwork",
+      "vpn",
+      "windows server"
+    ],
+    "stats": {
+      "jd_skills_total": 15,
+      "resume_skills_total": 8,
+      "matched_count": 0,
+      "missing_count": 15
+    }
+  },
+  "18067556.pdf": {
+    "filename": "18067556.pdf",
+    "similarity_score": "1.9%",
+    "skill_match_score": "0.0%",
+    "matched_skills": [],
+    "missing_skills": [
+      "ccna certification",
+      "cisco",
+      "communication",
+      "cybersecurity",
+      "dhcp",
+      "dns",
+      "firewalls",
+      "linux",
+      "networking",
+      "routing",
+      "switching",
+      "tcp/ip",
+      "teamwork",
+      "vpn",
+      "windows server"
+    ],
+    "stats": {
+      "jd_skills_total": 15,
+      "resume_skills_total": 43,
+      "matched_count": 0,
+      "missing_count": 15
+    }
+  },
+  "29051656.pdf": {
+    "filename": "29051656.pdf",
+    "similarity_score": "1.8%",
+    "skill_match_score": "0.0%",
+    "matched_skills": [],
+    "missing_skills": [
+      "ccna certification",
+      "cisco",
+      "communication",
+      "cybersecurity",
+      "dhcp",
+      "dns",
+      "firewalls",
+      "linux",
+      "networking",
+      "routing",
+      "switching",
+      "tcp/ip",
+      "teamwork",
+      "vpn",
+      "windows server"
+    ],
+    "stats": {
+      "jd_skills_total": 15,
+      "resume_skills_total": 32,
+      "matched_count": 0,
+      "missing_count": 15
+    }
+  },
+  "18187364.pdf": {
+    "filename": "18187364.pdf",
+    "similarity_score": "1.8%",
+    "skill_match_score": "0.0%",
+    "matched_skills": [],
+    "missing_skills": [
+      "ccna certification",
+      "cisco",
+      "communication",
+      "cybersecurity",
+      "dhcp",
+      "dns",
+      "firewalls",
+      "linux",
+      "networking",
+      "routing",
+      "switching",
+      "tcp/ip",
+      "teamwork",
+      "vpn",
+      "windows server"
+    ],
+    "stats": {
+      "jd_skills_total": 15,
+      "resume_skills_total": 17,
+      "matched_count": 0,
+      "missing_count": 15
+    }
+  },
+  "83816738.pdf": {
+    "filename": "83816738.pdf",
+    "similarity_score": "1.7%",
+    "skill_match_score": "6.7%",
+    "matched_skills": [
+      "communication"
+    ],
+    "missing_skills": [
+      "ccna certification",
+      "cisco",
+      "cybersecurity",
+      "dhcp",
+      "dns",
+      "firewalls",
+      "linux",
+      "networking",
+      "routing",
+      "switching",
+      "tcp/ip",
+      "teamwork",
+      "vpn",
+      "windows server"
+    ],
+    "stats": {
+      "jd_skills_total": 15,
+      "resume_skills_total": 65,
+      "matched_count": 1,
+      "missing_count": 14
+    }
+  },
+  "22776912.pdf": {
+    "filename": "22776912.pdf",
+    "similarity_score": "1.7%",
+    "skill_match_score": "0.0%",
+    "matched_skills": [],
+    "missing_skills": [
+      "ccna certification",
+      "cisco",
+      "communication",
+      "cybersecurity",
+      "dhcp",
+      "dns",
+      "firewalls",
+      "linux",
+      "networking",
+      "routing",
+      "switching",
+      "tcp/ip",
+      "teamwork",
+      "vpn",
+      "windows server"
+    ],
+    "stats": {
+      "jd_skills_total": 15,
+      "resume_skills_total": 40,
+      "matched_count": 0,
+      "missing_count": 15
+    }
+  },
+  "79541391.pdf": {
+    "filename": "79541391.pdf",
+    "similarity_score": "1.7%",
+    "skill_match_score": "0.0%",
+    "matched_skills": [],
+    "missing_skills": [
+      "ccna certification",
+      "cisco",
+      "communication",
+      "cybersecurity",
+      "dhcp",
+      "dns",
+      "firewalls",
+      "linux",
+      "networking",
+      "routing",
+      "switching",
+      "tcp/ip",
+      "teamwork",
+      "vpn",
+      "windows server"
+    ],
+    "stats": {
+      "jd_skills_total": 15,
+      "resume_skills_total": 21,
+      "matched_count": 0,
+      "missing_count": 15
+    }
+  },
+  "70089206.pdf": {
+    "filename": "70089206.pdf",
+    "similarity_score": "1.6%",
+    "skill_match_score": "0.0%",
+    "matched_skills": [],
+    "missing_skills": [
+      "ccna certification",
+      "cisco",
+      "communication",
+      "cybersecurity",
+      "dhcp",
+      "dns",
+      "firewalls",
+      "linux",
+      "networking",
+      "routing",
+      "switching",
+      "tcp/ip",
+      "teamwork",
+      "vpn",
+      "windows server"
+    ],
+    "stats": {
+      "jd_skills_total": 15,
+      "resume_skills_total": 36,
+      "matched_count": 0,
+      "missing_count": 15
+    }
+  },
+  "52618188.pdf": {
+    "filename": "52618188.pdf",
+    "similarity_score": "1.6%",
+    "skill_match_score": "0.0%",
+    "matched_skills": [],
+    "missing_skills": [
+      "ccna certification",
+      "cisco",
+      "communication",
+      "cybersecurity",
+      "dhcp",
+      "dns",
+      "firewalls",
+      "linux",
+      "networking",
+      "routing",
+      "switching",
+      "tcp/ip",
+      "teamwork",
+      "vpn",
+      "windows server"
+    ],
+    "stats": {
+      "jd_skills_total": 15,
+      "resume_skills_total": 24,
+      "matched_count": 0,
+      "missing_count": 15
+    }
+  },
+  "28697203.pdf": {
+    "filename": "28697203.pdf",
+    "similarity_score": "1.6%",
+    "skill_match_score": "6.7%",
+    "matched_skills": [
+      "communication"
+    ],
+    "missing_skills": [
+      "ccna certification",
+      "cisco",
+      "cybersecurity",
+      "dhcp",
+      "dns",
+      "firewalls",
+      "linux",
+      "networking",
+      "routing",
+      "switching",
+      "tcp/ip",
+      "teamwork",
+      "vpn",
+      "windows server"
+    ],
+    "stats": {
+      "jd_skills_total": 15,
+      "resume_skills_total": 16,
+      "matched_count": 1,
+      "missing_count": 14
+    }
+  },
+  "27485716.pdf": {
+    "filename": "27485716.pdf",
+    "similarity_score": "1.6%",
+    "skill_match_score": "0.0%",
+    "matched_skills": [],
+    "missing_skills": [
+      "ccna certification",
+      "cisco",
+      "communication",
+      "cybersecurity",
+      "dhcp",
+      "dns",
+      "firewalls",
+      "linux",
+      "networking",
+      "routing",
+      "switching",
+      "tcp/ip",
+      "teamwork",
+      "vpn",
+      "windows server"
+    ],
+    "stats": {
+      "jd_skills_total": 15,
+      "resume_skills_total": 19,
+      "matched_count": 0,
+      "missing_count": 15
+    }
+  },
+  "14789139.pdf": {
+    "filename": "14789139.pdf",
+    "similarity_score": "1.4%",
+    "skill_match_score": "6.7%",
+    "matched_skills": [
+      "communication"
+    ],
+    "missing_skills": [
+      "ccna certification",
+      "cisco",
+      "cybersecurity",
+      "dhcp",
+      "dns",
+      "firewalls",
+      "linux",
+      "networking",
+      "routing",
+      "switching",
+      "tcp/ip",
+      "teamwork",
+      "vpn",
+      "windows server"
+    ],
+    "stats": {
+      "jd_skills_total": 15,
+      "resume_skills_total": 32,
+      "matched_count": 1,
+      "missing_count": 14
+    }
+  },
+  "31111279.pdf": {
+    "filename": "31111279.pdf",
+    "similarity_score": "1.3%",
+    "skill_match_score": "0.0%",
+    "matched_skills": [],
+    "missing_skills": [
+      "ccna certification",
+      "cisco",
+      "communication",
+      "cybersecurity",
+      "dhcp",
+      "dns",
+      "firewalls",
+      "linux",
+      "networking",
+      "routing",
+      "switching",
+      "tcp/ip",
+      "teamwork",
+      "vpn",
+      "windows server"
+    ],
+    "stats": {
+      "jd_skills_total": 15,
+      "resume_skills_total": 13,
+      "matched_count": 0,
+      "missing_count": 15
+    }
+  },
+  "20674668.pdf": {
+    "filename": "20674668.pdf",
+    "similarity_score": "1.2%",
+    "skill_match_score": "0.0%",
+    "matched_skills": [],
+    "missing_skills": [
+      "ccna certification",
+      "cisco",
+      "communication",
+      "cybersecurity",
+      "dhcp",
+      "dns",
+      "firewalls",
+      "linux",
+      "networking",
+      "routing",
+      "switching",
+      "tcp/ip",
+      "teamwork",
+      "vpn",
+      "windows server"
+    ],
+    "stats": {
+      "jd_skills_total": 15,
+      "resume_skills_total": 37,
+      "matched_count": 0,
+      "missing_count": 15
+    }
+  },
+  "35325329.pdf": {
+    "filename": "35325329.pdf",
+    "similarity_score": "1.2%",
+    "skill_match_score": "0.0%",
+    "matched_skills": [],
+    "missing_skills": [
+      "ccna certification",
+      "cisco",
+      "communication",
+      "cybersecurity",
+      "dhcp",
+      "dns",
+      "firewalls",
+      "linux",
+      "networking",
+      "routing",
+      "switching",
+      "tcp/ip",
+      "teamwork",
+      "vpn",
+      "windows server"
+    ],
+    "stats": {
+      "jd_skills_total": 15,
+      "resume_skills_total": 6,
+      "matched_count": 0,
+      "missing_count": 15
+    }
+  },
+  "16899268.pdf": {
+    "filename": "16899268.pdf",
+    "similarity_score": "1.1%",
+    "skill_match_score": "0.0%",
+    "matched_skills": [],
+    "missing_skills": [
+      "ccna certification",
+      "cisco",
+      "communication",
+      "cybersecurity",
+      "dhcp",
+      "dns",
+      "firewalls",
+      "linux",
+      "networking",
+      "routing",
+      "switching",
+      "tcp/ip",
+      "teamwork",
+      "vpn",
+      "windows server"
+    ],
+    "stats": {
+      "jd_skills_total": 15,
+      "resume_skills_total": 18,
+      "matched_count": 0,
+      "missing_count": 15
+    }
+  },
+  "24230851.pdf": {
+    "filename": "24230851.pdf",
+    "similarity_score": "1.1%",
+    "skill_match_score": "0.0%",
+    "matched_skills": [],
+    "missing_skills": [
+      "ccna certification",
+      "cisco",
+      "communication",
+      "cybersecurity",
+      "dhcp",
+      "dns",
+      "firewalls",
+      "linux",
+      "networking",
+      "routing",
+      "switching",
+      "tcp/ip",
+      "teamwork",
+      "vpn",
+      "windows server"
+    ],
+    "stats": {
+      "jd_skills_total": 15,
+      "resume_skills_total": 13,
+      "matched_count": 0,
+      "missing_count": 15
+    }
+  },
+  "39718499.pdf": {
+    "filename": "39718499.pdf",
+    "similarity_score": "1.0%",
+    "skill_match_score": "0.0%",
+    "matched_skills": [],
+    "missing_skills": [
+      "ccna certification",
+      "cisco",
+      "communication",
+      "cybersecurity",
+      "dhcp",
+      "dns",
+      "firewalls",
+      "linux",
+      "networking",
+      "routing",
+      "switching",
+      "tcp/ip",
+      "teamwork",
+      "vpn",
+      "windows server"
+    ],
+    "stats": {
+      "jd_skills_total": 15,
+      "resume_skills_total": 14,
+      "matched_count": 0,
+      "missing_count": 15
+    }
+  },
+  "19201175.pdf": {
+    "filename": "19201175.pdf",
+    "similarity_score": "1.0%",
+    "skill_match_score": "0.0%",
+    "matched_skills": [],
+    "missing_skills": [
+      "ccna certification",
+      "cisco",
+      "communication",
+      "cybersecurity",
+      "dhcp",
+      "dns",
+      "firewalls",
+      "linux",
+      "networking",
+      "routing",
+      "switching",
+      "tcp/ip",
+      "teamwork",
+      "vpn",
+      "windows server"
+    ],
+    "stats": {
+      "jd_skills_total": 15,
+      "resume_skills_total": 16,
+      "matched_count": 0,
+      "missing_count": 15
+    }
+  },
+  "24038620.pdf": {
+    "filename": "24038620.pdf",
+    "similarity_score": "0.8%",
+    "skill_match_score": "0.0%",
+    "matched_skills": [],
+    "missing_skills": [
+      "ccna certification",
+      "cisco",
+      "communication",
+      "cybersecurity",
+      "dhcp",
+      "dns",
+      "firewalls",
+      "linux",
+      "networking",
+      "routing",
+      "switching",
+      "tcp/ip",
+      "teamwork",
+      "vpn",
+      "windows server"
+    ],
+    "stats": {
+      "jd_skills_total": 15,
+      "resume_skills_total": 30,
+      "matched_count": 0,
+      "missing_count": 15
+    }
+  },
+  "91121135.pdf": {
+    "filename": "91121135.pdf",
+    "similarity_score": "0.7%",
+    "skill_match_score": "0.0%",
+    "matched_skills": [],
+    "missing_skills": [
+      "ccna certification",
+      "cisco",
+      "communication",
+      "cybersecurity",
+      "dhcp",
+      "dns",
+      "firewalls",
+      "linux",
+      "networking",
+      "routing",
+      "switching",
+      "tcp/ip",
+      "teamwork",
+      "vpn",
+      "windows server"
+    ],
+    "stats": {
+      "jd_skills_total": 15,
+      "resume_skills_total": 23,
+      "matched_count": 0,
+      "missing_count": 15
+    }
+  },
+  "17681064.pdf": {
+    "filename": "17681064.pdf",
+    "similarity_score": "0.7%",
+    "skill_match_score": "0.0%",
+    "matched_skills": [],
+    "missing_skills": [
+      "ccna certification",
+      "cisco",
+      "communication",
+      "cybersecurity",
+      "dhcp",
+      "dns",
+      "firewalls",
+      "linux",
+      "networking",
+      "routing",
+      "switching",
+      "tcp/ip",
+      "teamwork",
+      "vpn",
+      "windows server"
+    ],
+    "stats": {
+      "jd_skills_total": 15,
+      "resume_skills_total": 8,
+      "matched_count": 0,
+      "missing_count": 15
+    }
+  },
+  "18752129.pdf": {
+    "filename": "18752129.pdf",
+    "similarity_score": "0.7%",
+    "skill_match_score": "6.7%",
+    "matched_skills": [
+      "communication"
+    ],
+    "missing_skills": [
+      "ccna certification",
+      "cisco",
+      "cybersecurity",
+      "dhcp",
+      "dns",
+      "firewalls",
+      "linux",
+      "networking",
+      "routing",
+      "switching",
+      "tcp/ip",
+      "teamwork",
+      "vpn",
+      "windows server"
+    ],
+    "stats": {
+      "jd_skills_total": 15,
+      "resume_skills_total": 12,
+      "matched_count": 1,
+      "missing_count": 14
+    }
+  },
+  "89413122.pdf": {
+    "filename": "89413122.pdf",
+    "similarity_score": "0.6%",
+    "skill_match_score": "0.0%",
+    "matched_skills": [],
+    "missing_skills": [
+      "ccna certification",
+      "cisco",
+      "communication",
+      "cybersecurity",
+      "dhcp",
+      "dns",
+      "firewalls",
+      "linux",
+      "networking",
+      "routing",
+      "switching",
+      "tcp/ip",
+      "teamwork",
+      "vpn",
+      "windows server"
+    ],
+    "stats": {
+      "jd_skills_total": 15,
+      "resume_skills_total": 12,
+      "matched_count": 0,
+      "missing_count": 15
+    }
+  },
+  "29075857.pdf": {
+    "filename": "29075857.pdf",
+    "similarity_score": "0.6%",
+    "skill_match_score": "0.0%",
+    "matched_skills": [],
+    "missing_skills": [
+      "ccna certification",
+      "cisco",
+      "communication",
+      "cybersecurity",
+      "dhcp",
+      "dns",
+      "firewalls",
+      "linux",
+      "networking",
+      "routing",
+      "switching",
+      "tcp/ip",
+      "teamwork",
+      "vpn",
+      "windows server"
+    ],
+    "stats": {
+      "jd_skills_total": 15,
+      "resume_skills_total": 24,
+      "matched_count": 0,
+      "missing_count": 15
+    }
+  },
+  "23527321.pdf": {
+    "filename": "23527321.pdf",
+    "similarity_score": "0.5%",
+    "skill_match_score": "0.0%",
+    "matched_skills": [],
+    "missing_skills": [
+      "ccna certification",
+      "cisco",
+      "communication",
+      "cybersecurity",
+      "dhcp",
+      "dns",
+      "firewalls",
+      "linux",
+      "networking",
+      "routing",
+      "switching",
+      "tcp/ip",
+      "teamwork",
+      "vpn",
+      "windows server"
+    ],
+    "stats": {
+      "jd_skills_total": 15,
+      "resume_skills_total": 15,
+      "matched_count": 0,
+      "missing_count": 15
+    }
+  },
+  "27536013.pdf": {
+    "filename": "27536013.pdf",
+    "similarity_score": "0.5%",
+    "skill_match_score": "6.7%",
+    "matched_skills": [
+      "communication"
+    ],
+    "missing_skills": [
+      "ccna certification",
+      "cisco",
+      "cybersecurity",
+      "dhcp",
+      "dns",
+      "firewalls",
+      "linux",
+      "networking",
+      "routing",
+      "switching",
+      "tcp/ip",
+      "teamwork",
+      "vpn",
+      "windows server"
+    ],
+    "stats": {
+      "jd_skills_total": 15,
+      "resume_skills_total": 15,
+      "matched_count": 1,
+      "missing_count": 14
+    }
+  },
+  "25857360.pdf": {
+    "filename": "25857360.pdf",
+    "similarity_score": "0.5%",
+    "skill_match_score": "0.0%",
+    "matched_skills": [],
+    "missing_skills": [
+      "ccna certification",
+      "cisco",
+      "communication",
+      "cybersecurity",
+      "dhcp",
+      "dns",
+      "firewalls",
+      "linux",
+      "networking",
+      "routing",
+      "switching",
+      "tcp/ip",
+      "teamwork",
+      "vpn",
+      "windows server"
+    ],
+    "stats": {
+      "jd_skills_total": 15,
+      "resume_skills_total": 14,
+      "matched_count": 0,
+      "missing_count": 15
+    }
+  },
+  "68460556.pdf": {
+    "filename": "68460556.pdf",
+    "similarity_score": "0.5%",
+    "skill_match_score": "0.0%",
+    "matched_skills": [],
+    "missing_skills": [
+      "ccna certification",
+      "cisco",
+      "communication",
+      "cybersecurity",
+      "dhcp",
+      "dns",
+      "firewalls",
+      "linux",
+      "networking",
+      "routing",
+      "switching",
+      "tcp/ip",
+      "teamwork",
+      "vpn",
+      "windows server"
+    ],
+    "stats": {
+      "jd_skills_total": 15,
+      "resume_skills_total": 11,
+      "matched_count": 0,
+      "missing_count": 15
+    }
+  },
+  "18159866.pdf": {
+    "filename": "18159866.pdf",
+    "similarity_score": "0.4%",
+    "skill_match_score": "0.0%",
+    "matched_skills": [],
+    "missing_skills": [
+      "ccna certification",
+      "cisco",
+      "communication",
+      "cybersecurity",
+      "dhcp",
+      "dns",
+      "firewalls",
+      "linux",
+      "networking",
+      "routing",
+      "switching",
+      "tcp/ip",
+      "teamwork",
+      "vpn",
+      "windows server"
+    ],
+    "stats": {
+      "jd_skills_total": 15,
+      "resume_skills_total": 12,
+      "matched_count": 0,
+      "missing_count": 15
+    }
+  },
+  "48037995.pdf": {
+    "filename": "48037995.pdf",
+    "similarity_score": "0.3%",
+    "skill_match_score": "6.7%",
+    "matched_skills": [
+      "communication"
+    ],
+    "missing_skills": [
+      "ccna certification",
+      "cisco",
+      "cybersecurity",
+      "dhcp",
+      "dns",
+      "firewalls",
+      "linux",
+      "networking",
+      "routing",
+      "switching",
+      "tcp/ip",
+      "teamwork",
+      "vpn",
+      "windows server"
+    ],
+    "stats": {
+      "jd_skills_total": 15,
+      "resume_skills_total": 11,
+      "matched_count": 1,
+      "missing_count": 14
+    }
+  },
+  "33381211.pdf": {
+    "filename": "33381211.pdf",
+    "similarity_score": "0.1%",
+    "skill_match_score": "0.0%",
+    "matched_skills": [],
+    "missing_skills": [
+      "ccna certification",
+      "cisco",
+      "communication",
+      "cybersecurity",
+      "dhcp",
+      "dns",
+      "firewalls",
+      "linux",
+      "networking",
+      "routing",
+      "switching",
+      "tcp/ip",
+      "teamwork",
+      "vpn",
+      "windows server"
+    ],
+    "stats": {
+      "jd_skills_total": 15,
+      "resume_skills_total": 10,
+      "matched_count": 0,
+      "missing_count": 15
+    }
+  },
+  "23666211.pdf": {
+    "filename": "23666211.pdf",
+    "similarity_score": "0.0%",
+    "skill_match_score": "0.0%",
+    "matched_skills": [],
+    "missing_skills": [
+      "ccna certification",
+      "cisco",
+      "communication",
+      "cybersecurity",
+      "dhcp",
+      "dns",
+      "firewalls",
+      "linux",
+      "networking",
+      "routing",
+      "switching",
+      "tcp/ip",
+      "teamwork",
+      "vpn",
+      "windows server"
+    ],
+    "stats": {
+      "jd_skills_total": 15,
+      "resume_skills_total": 10,
+      "matched_count": 0,
+      "missing_count": 15
+    }
+  },
+  "20024870.pdf": {
+    "filename": "20024870.pdf",
+    "similarity_score": "0.0%",
+    "skill_match_score": "0.0%",
+    "matched_skills": [],
+    "missing_skills": [
+      "ccna certification",
+      "cisco",
+      "communication",
+      "cybersecurity",
+      "dhcp",
+      "dns",
+      "firewalls",
+      "linux",
+      "networking",
+      "routing",
+      "switching",
+      "tcp/ip",
+      "teamwork",
+      "vpn",
+      "windows server"
+    ],
+    "stats": {
+      "jd_skills_total": 15,
+      "resume_skills_total": 30,
+      "matched_count": 0,
+      "missing_count": 15
+    }
+  },
+  "17987433.pdf": {
+    "filename": "17987433.pdf",
+    "similarity_score": "0.0%",
+    "skill_match_score": "0.0%",
+    "matched_skills": [],
+    "missing_skills": [
+      "ccna certification",
+      "cisco",
+      "communication",
+      "cybersecurity",
+      "dhcp",
+      "dns",
+      "firewalls",
+      "linux",
+      "networking",
+      "routing",
+      "switching",
+      "tcp/ip",
+      "teamwork",
+      "vpn",
+      "windows server"
+    ],
+    "stats": {
+      "jd_skills_total": 15,
+      "resume_skills_total": 22,
+      "matched_count": 0,
+      "missing_count": 15
+    }
+  }
+}

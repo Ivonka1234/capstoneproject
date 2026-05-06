@@ -1,0 +1,8 @@
+pdfplumber
+ollama
+tqdm
+pandas
+scikit-learn
+nltk
+python-docx
+flask

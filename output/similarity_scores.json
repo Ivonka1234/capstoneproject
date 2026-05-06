@@ -1,0 +1,602 @@
+{
+  "20824105.pdf": {
+    "filename": "20824105.pdf",
+    "similarity_score": 0.2782,
+    "match_percentage": "27.8%"
+  },
+  "31243710.pdf": {
+    "filename": "31243710.pdf",
+    "similarity_score": 0.2397,
+    "match_percentage": "24.0%"
+  },
+  "15651486.pdf": {
+    "filename": "15651486.pdf",
+    "similarity_score": 0.2192,
+    "match_percentage": "21.9%"
+  },
+  "17641670.pdf": {
+    "filename": "17641670.pdf",
+    "similarity_score": 0.1711,
+    "match_percentage": "17.1%"
+  },
+  "13477922.pdf": {
+    "filename": "13477922.pdf",
+    "similarity_score": 0.1699,
+    "match_percentage": "17.0%"
+  },
+  "17688766.pdf": {
+    "filename": "17688766.pdf",
+    "similarity_score": 0.1504,
+    "match_percentage": "15.0%"
+  },
+  "20879311.pdf": {
+    "filename": "20879311.pdf",
+    "similarity_score": 0.1278,
+    "match_percentage": "12.8%"
+  },
+  "13836471.pdf": {
+    "filename": "13836471.pdf",
+    "similarity_score": 0.1221,
+    "match_percentage": "12.2%"
+  },
+  "16533554.pdf": {
+    "filename": "16533554.pdf",
+    "similarity_score": 0.1195,
+    "match_percentage": "11.9%"
+  },
+  "27770859.pdf": {
+    "filename": "27770859.pdf",
+    "similarity_score": 0.1194,
+    "match_percentage": "11.9%"
+  },
+  "66832845.pdf": {
+    "filename": "66832845.pdf",
+    "similarity_score": 0.1164,
+    "match_percentage": "11.6%"
+  },
+  "57002858.pdf": {
+    "filename": "57002858.pdf",
+    "similarity_score": 0.1114,
+    "match_percentage": "11.1%"
+  },
+  "10089434.pdf": {
+    "filename": "10089434.pdf",
+    "similarity_score": 0.1094,
+    "match_percentage": "10.9%"
+  },
+  "24913648.pdf": {
+    "filename": "24913648.pdf",
+    "similarity_score": 0.1084,
+    "match_percentage": "10.8%"
+  },
+  "10641230.pdf": {
+    "filename": "10641230.pdf",
+    "similarity_score": 0.106,
+    "match_percentage": "10.6%"
+  },
+  "38753827.pdf": {
+    "filename": "38753827.pdf",
+    "similarity_score": 0.1058,
+    "match_percentage": "10.6%"
+  },
+  "18301617.pdf": {
+    "filename": "18301617.pdf",
+    "similarity_score": 0.0951,
+    "match_percentage": "9.5%"
+  },
+  "11584809.pdf": {
+    "filename": "11584809.pdf",
+    "similarity_score": 0.0921,
+    "match_percentage": "9.2%"
+  },
+  "39413067.pdf": {
+    "filename": "39413067.pdf",
+    "similarity_score": 0.0919,
+    "match_percentage": "9.2%"
+  },
+  "27058381.pdf": {
+    "filename": "27058381.pdf",
+    "similarity_score": 0.0882,
+    "match_percentage": "8.8%"
+  },
+  "22450718.pdf": {
+    "filename": "22450718.pdf",
+    "similarity_score": 0.0858,
+    "match_percentage": "8.6%"
+  },
+  "11580408.pdf": {
+    "filename": "11580408.pdf",
+    "similarity_score": 0.0797,
+    "match_percentage": "8.0%"
+  },
+  "26768723.pdf": {
+    "filename": "26768723.pdf",
+    "similarity_score": 0.0783,
+    "match_percentage": "7.8%"
+  },
+  "46260230.pdf": {
+    "filename": "46260230.pdf",
+    "similarity_score": 0.0741,
+    "match_percentage": "7.4%"
+  },
+  "36856210.pdf": {
+    "filename": "36856210.pdf",
+    "similarity_score": 0.0731,
+    "match_percentage": "7.3%"
+  },
+  "20408458.pdf": {
+    "filename": "20408458.pdf",
+    "similarity_score": 0.0702,
+    "match_percentage": "7.0%"
+  },
+  "24889109.pdf": {
+    "filename": "24889109.pdf",
+    "similarity_score": 0.07,
+    "match_percentage": "7.0%"
+  },
+  "27295996.pdf": {
+    "filename": "27295996.pdf",
+    "similarity_score": 0.0691,
+    "match_percentage": "6.9%"
+  },
+  "20237244.pdf": {
+    "filename": "20237244.pdf",
+    "similarity_score": 0.0689,
+    "match_percentage": "6.9%"
+  },
+  "19850482.pdf": {
+    "filename": "19850482.pdf",
+    "similarity_score": 0.0671,
+    "match_percentage": "6.7%"
+  },
+  "33241454.pdf": {
+    "filename": "33241454.pdf",
+    "similarity_score": 0.0659,
+    "match_percentage": "6.6%"
+  },
+  "26480367.pdf": {
+    "filename": "26480367.pdf",
+    "similarity_score": 0.0658,
+    "match_percentage": "6.6%"
+  },
+  "36434348.pdf": {
+    "filename": "36434348.pdf",
+    "similarity_score": 0.0646,
+    "match_percentage": "6.5%"
+  },
+  "15802627.pdf": {
+    "filename": "15802627.pdf",
+    "similarity_score": 0.0635,
+    "match_percentage": "6.3%"
+  },
+  "28126340.pdf": {
+    "filename": "28126340.pdf",
+    "similarity_score": 0.0628,
+    "match_percentage": "6.3%"
+  },
+  "18176523.pdf": {
+    "filename": "18176523.pdf",
+    "similarity_score": 0.0627,
+    "match_percentage": "6.3%"
+  },
+  "21283365.pdf": {
+    "filename": "21283365.pdf",
+    "similarity_score": 0.0624,
+    "match_percentage": "6.2%"
+  },
+  "10247517.pdf": {
+    "filename": "10247517.pdf",
+    "similarity_score": 0.0609,
+    "match_percentage": "6.1%"
+  },
+  "15791766.pdf": {
+    "filename": "15791766.pdf",
+    "similarity_score": 0.0602,
+    "match_percentage": "6.0%"
+  },
+  "10553553.pdf": {
+    "filename": "10553553.pdf",
+    "similarity_score": 0.0597,
+    "match_percentage": "6.0%"
+  },
+  "28672970.pdf": {
+    "filename": "28672970.pdf",
+    "similarity_score": 0.0597,
+    "match_percentage": "6.0%"
+  },
+  "92069209.pdf": {
+    "filename": "92069209.pdf",
+    "similarity_score": 0.0563,
+    "match_percentage": "5.6%"
+  },
+  "13385306.pdf": {
+    "filename": "13385306.pdf",
+    "similarity_score": 0.0557,
+    "match_percentage": "5.6%"
+  },
+  "90867631.pdf": {
+    "filename": "90867631.pdf",
+    "similarity_score": 0.0552,
+    "match_percentage": "5.5%"
+  },
+  "51639418.pdf": {
+    "filename": "51639418.pdf",
+    "similarity_score": 0.0529,
+    "match_percentage": "5.3%"
+  },
+  "52246737.pdf": {
+    "filename": "52246737.pdf",
+    "similarity_score": 0.0527,
+    "match_percentage": "5.3%"
+  },
+  "81761658.pdf": {
+    "filename": "81761658.pdf",
+    "similarity_score": 0.0527,
+    "match_percentage": "5.3%"
+  },
+  "23864648.pdf": {
+    "filename": "23864648.pdf",
+    "similarity_score": 0.052,
+    "match_percentage": "5.2%"
+  },
+  "37764298.pdf": {
+    "filename": "37764298.pdf",
+    "similarity_score": 0.0513,
+    "match_percentage": "5.1%"
+  },
+  "28035460.pdf": {
+    "filename": "28035460.pdf",
+    "similarity_score": 0.0512,
+    "match_percentage": "5.1%"
+  },
+  "30223363.pdf": {
+    "filename": "30223363.pdf",
+    "similarity_score": 0.0498,
+    "match_percentage": "5.0%"
+  },
+  "51363762.pdf": {
+    "filename": "51363762.pdf",
+    "similarity_score": 0.0484,
+    "match_percentage": "4.8%"
+  },
+  "91635250.pdf": {
+    "filename": "91635250.pdf",
+    "similarity_score": 0.0479,
+    "match_percentage": "4.8%"
+  },
+  "27372171.pdf": {
+    "filename": "27372171.pdf",
+    "similarity_score": 0.0476,
+    "match_percentage": "4.8%"
+  },
+  "12045067.pdf": {
+    "filename": "12045067.pdf",
+    "similarity_score": 0.0443,
+    "match_percentage": "4.4%"
+  },
+  "29975124.pdf": {
+    "filename": "29975124.pdf",
+    "similarity_score": 0.0431,
+    "match_percentage": "4.3%"
+  },
+  "15118506.pdf": {
+    "filename": "15118506.pdf",
+    "similarity_score": 0.043,
+    "match_percentage": "4.3%"
+  },
+  "25959103.pdf": {
+    "filename": "25959103.pdf",
+    "similarity_score": 0.0427,
+    "match_percentage": "4.3%"
+  },
+  "40018190.pdf": {
+    "filename": "40018190.pdf",
+    "similarity_score": 0.0422,
+    "match_percentage": "4.2%"
+  },
+  "15297298.pdf": {
+    "filename": "15297298.pdf",
+    "similarity_score": 0.0413,
+    "match_percentage": "4.1%"
+  },
+  "11957080.pdf": {
+    "filename": "11957080.pdf",
+    "similarity_score": 0.0372,
+    "match_percentage": "3.7%"
+  },
+  "91697974.pdf": {
+    "filename": "91697974.pdf",
+    "similarity_score": 0.0366,
+    "match_percentage": "3.7%"
+  },
+  "37242217.pdf": {
+    "filename": "37242217.pdf",
+    "similarity_score": 0.036,
+    "match_percentage": "3.6%"
+  },
+  "21780877.pdf": {
+    "filename": "21780877.pdf",
+    "similarity_score": 0.0356,
+    "match_percentage": "3.6%"
+  },
+  "19796840.pdf": {
+    "filename": "19796840.pdf",
+    "similarity_score": 0.0355,
+    "match_percentage": "3.5%"
+  },
+  "24020470.pdf": {
+    "filename": "24020470.pdf",
+    "similarity_score": 0.0349,
+    "match_percentage": "3.5%"
+  },
+  "25905275.pdf": {
+    "filename": "25905275.pdf",
+    "similarity_score": 0.0342,
+    "match_percentage": "3.4%"
+  },
+  "28897981.pdf": {
+    "filename": "28897981.pdf",
+    "similarity_score": 0.0341,
+    "match_percentage": "3.4%"
+  },
+  "12763627.pdf": {
+    "filename": "12763627.pdf",
+    "similarity_score": 0.034,
+    "match_percentage": "3.4%"
+  },
+  "20001721.pdf": {
+    "filename": "20001721.pdf",
+    "similarity_score": 0.0337,
+    "match_percentage": "3.4%"
+  },
+  "25207620.pdf": {
+    "filename": "25207620.pdf",
+    "similarity_score": 0.0337,
+    "match_percentage": "3.4%"
+  },
+  "10265057.pdf": {
+    "filename": "10265057.pdf",
+    "similarity_score": 0.0321,
+    "match_percentage": "3.2%"
+  },
+  "26801767.pdf": {
+    "filename": "26801767.pdf",
+    "similarity_score": 0.0304,
+    "match_percentage": "3.0%"
+  },
+  "17111768.pdf": {
+    "filename": "17111768.pdf",
+    "similarity_score": 0.0288,
+    "match_percentage": "2.9%"
+  },
+  "10840430.pdf": {
+    "filename": "10840430.pdf",
+    "similarity_score": 0.0282,
+    "match_percentage": "2.8%"
+  },
+  "16186411.pdf": {
+    "filename": "16186411.pdf",
+    "similarity_score": 0.0281,
+    "match_percentage": "2.8%"
+  },
+  "12635195.pdf": {
+    "filename": "12635195.pdf",
+    "similarity_score": 0.0276,
+    "match_percentage": "2.8%"
+  },
+  "24083609.pdf": {
+    "filename": "24083609.pdf",
+    "similarity_score": 0.0264,
+    "match_percentage": "2.6%"
+  },
+  "26746496.pdf": {
+    "filename": "26746496.pdf",
+    "similarity_score": 0.0263,
+    "match_percentage": "2.6%"
+  },
+  "10839851.pdf": {
+    "filename": "10839851.pdf",
+    "similarity_score": 0.0243,
+    "match_percentage": "2.4%"
+  },
+  "13405733.pdf": {
+    "filename": "13405733.pdf",
+    "similarity_score": 0.0234,
+    "match_percentage": "2.3%"
+  },
+  "32959732.pdf": {
+    "filename": "32959732.pdf",
+    "similarity_score": 0.0233,
+    "match_percentage": "2.3%"
+  },
+  "25990239.pdf": {
+    "filename": "25990239.pdf",
+    "similarity_score": 0.0227,
+    "match_percentage": "2.3%"
+  },
+  "64017585.pdf": {
+    "filename": "64017585.pdf",
+    "similarity_score": 0.0227,
+    "match_percentage": "2.3%"
+  },
+  "41344156.pdf": {
+    "filename": "41344156.pdf",
+    "similarity_score": 0.0193,
+    "match_percentage": "1.9%"
+  },
+  "18067556.pdf": {
+    "filename": "18067556.pdf",
+    "similarity_score": 0.0189,
+    "match_percentage": "1.9%"
+  },
+  "12334140.pdf": {
+    "filename": "12334140.pdf",
+    "similarity_score": 0.0188,
+    "match_percentage": "1.9%"
+  },
+  "18187364.pdf": {
+    "filename": "18187364.pdf",
+    "similarity_score": 0.0179,
+    "match_percentage": "1.8%"
+  },
+  "29051656.pdf": {
+    "filename": "29051656.pdf",
+    "similarity_score": 0.0175,
+    "match_percentage": "1.8%"
+  },
+  "79541391.pdf": {
+    "filename": "79541391.pdf",
+    "similarity_score": 0.0174,
+    "match_percentage": "1.7%"
+  },
+  "83816738.pdf": {
+    "filename": "83816738.pdf",
+    "similarity_score": 0.0174,
+    "match_percentage": "1.7%"
+  },
+  "22776912.pdf": {
+    "filename": "22776912.pdf",
+    "similarity_score": 0.0171,
+    "match_percentage": "1.7%"
+  },
+  "70089206.pdf": {
+    "filename": "70089206.pdf",
+    "similarity_score": 0.0163,
+    "match_percentage": "1.6%"
+  },
+  "52618188.pdf": {
+    "filename": "52618188.pdf",
+    "similarity_score": 0.0161,
+    "match_percentage": "1.6%"
+  },
+  "27485716.pdf": {
+    "filename": "27485716.pdf",
+    "similarity_score": 0.016,
+    "match_percentage": "1.6%"
+  },
+  "28697203.pdf": {
+    "filename": "28697203.pdf",
+    "similarity_score": 0.0156,
+    "match_percentage": "1.6%"
+  },
+  "14789139.pdf": {
+    "filename": "14789139.pdf",
+    "similarity_score": 0.0144,
+    "match_percentage": "1.4%"
+  },
+  "31111279.pdf": {
+    "filename": "31111279.pdf",
+    "similarity_score": 0.0127,
+    "match_percentage": "1.3%"
+  },
+  "20674668.pdf": {
+    "filename": "20674668.pdf",
+    "similarity_score": 0.0119,
+    "match_percentage": "1.2%"
+  },
+  "35325329.pdf": {
+    "filename": "35325329.pdf",
+    "similarity_score": 0.0119,
+    "match_percentage": "1.2%"
+  },
+  "24230851.pdf": {
+    "filename": "24230851.pdf",
+    "similarity_score": 0.0109,
+    "match_percentage": "1.1%"
+  },
+  "16899268.pdf": {
+    "filename": "16899268.pdf",
+    "similarity_score": 0.0108,
+    "match_percentage": "1.1%"
+  },
+  "19201175.pdf": {
+    "filename": "19201175.pdf",
+    "similarity_score": 0.0103,
+    "match_percentage": "1.0%"
+  },
+  "39718499.pdf": {
+    "filename": "39718499.pdf",
+    "similarity_score": 0.0097,
+    "match_percentage": "1.0%"
+  },
+  "24038620.pdf": {
+    "filename": "24038620.pdf",
+    "similarity_score": 0.0075,
+    "match_percentage": "0.8%"
+  },
+  "17681064.pdf": {
+    "filename": "17681064.pdf",
+    "similarity_score": 0.0074,
+    "match_percentage": "0.7%"
+  },
+  "18752129.pdf": {
+    "filename": "18752129.pdf",
+    "similarity_score": 0.007,
+    "match_percentage": "0.7%"
+  },
+  "91121135.pdf": {
+    "filename": "91121135.pdf",
+    "similarity_score": 0.0066,
+    "match_percentage": "0.7%"
+  },
+  "89413122.pdf": {
+    "filename": "89413122.pdf",
+    "similarity_score": 0.0062,
+    "match_percentage": "0.6%"
+  },
+  "29075857.pdf": {
+    "filename": "29075857.pdf",
+    "similarity_score": 0.0058,
+    "match_percentage": "0.6%"
+  },
+  "25857360.pdf": {
+    "filename": "25857360.pdf",
+    "similarity_score": 0.005,
+    "match_percentage": "0.5%"
+  },
+  "68460556.pdf": {
+    "filename": "68460556.pdf",
+    "similarity_score": 0.0049,
+    "match_percentage": "0.5%"
+  },
+  "23527321.pdf": {
+    "filename": "23527321.pdf",
+    "similarity_score": 0.0048,
+    "match_percentage": "0.5%"
+  },
+  "27536013.pdf": {
+    "filename": "27536013.pdf",
+    "similarity_score": 0.0046,
+    "match_percentage": "0.5%"
+  },
+  "18159866.pdf": {
+    "filename": "18159866.pdf",
+    "similarity_score": 0.0036,
+    "match_percentage": "0.4%"
+  },
+  "48037995.pdf": {
+    "filename": "48037995.pdf",
+    "similarity_score": 0.003,
+    "match_percentage": "0.3%"
+  },
+  "33381211.pdf": {
+    "filename": "33381211.pdf",
+    "similarity_score": 0.0014,
+    "match_percentage": "0.1%"
+  },
+  "17987433.pdf": {
+    "filename": "17987433.pdf",
+    "similarity_score": 0.0,
+    "match_percentage": "0.0%"
+  },
+  "20024870.pdf": {
+    "filename": "20024870.pdf",
+    "similarity_score": 0.0,
+    "match_percentage": "0.0%"
+  },
+  "23666211.pdf": {
+    "filename": "23666211.pdf",
+    "similarity_score": 0.0,
+    "match_percentage": "0.0%"
+  }
+}
