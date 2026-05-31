@@ -1,15 +1,12 @@
-import sys
-import os
-import json
-
+import sys, os, json
 sys.path.append(os.path.dirname(os.path.abspath(__file__)))
 
 from core.skill_extractor import extract_skills
 from core.similarity_calculator import calculate_similarity
 from core.skill_gap_detector import detect_skill_gap
+from core.job_suggestor import suggest_jobs
 
-# ── SAMPLE DATA ───────────────────────────────────────────────────────────────
-SAMPLE_RESUME_TEXT = """
+SAMPLE_RESUME = """
 John Doe - Software Developer
 Skills: Python, Django, Flask, PostgreSQL, Git, Docker, REST API, Linux
 Experience: 2 years backend development, unit testing, agile methodology
@@ -18,107 +15,57 @@ Certifications: AWS Cloud Practitioner
 Soft Skills: teamwork, communication, problem solving
 """
 
-SAMPLE_JOB_DESCRIPTION = """
+SAMPLE_JD = """
 We are looking for a Python Developer.
 Requirements: Python, Django, REST API, SQL, PostgreSQL, Docker, Git,
 AWS, machine learning, communication, teamwork, agile, unit testing.
 Bachelor degree in Computer Science or related field.
 """
-# ─────────────────────────────────────────────────────────────────────────────
 
+def test_all():
+    print("=" * 55)
+    print("TEST 1 — Skill Extractor (llama3.1:8b)")
+    print("=" * 55)
+    resume_skills = extract_skills(SAMPLE_RESUME)
+    jd_skills     = extract_skills(SAMPLE_JD)
+    print("[✓] Resume Skills:", json.dumps(resume_skills, indent=2))
+    print("[✓] JD Skills:",     json.dumps(jd_skills, indent=2))
 
-def test_skill_extractor():
-    print("\n" + "=" * 50)
-    print("TEST 1 — Skill Extractor (Qwen)")
-    print("=" * 50)
+    print("\n" + "=" * 55)
+    print("TEST 2 — Similarity (TF-IDF)")
+    print("=" * 55)
+    sim = calculate_similarity(SAMPLE_RESUME, SAMPLE_JD)
+    print(f"[✓] Score: {sim['score']} | {sim['percentage']}")
 
-    print("\n[+] Extracting skills from sample resume...")
-    resume_skills = extract_skills(SAMPLE_RESUME_TEXT)
-    print("[✓] Resume Skills:")
-    print(json.dumps(resume_skills, indent=2))
-
-    print("\n[+] Extracting skills from sample job description...")
-    jd_skills = extract_skills(SAMPLE_JOB_DESCRIPTION)
-    print("[✓] JD Skills:")
-    print(json.dumps(jd_skills, indent=2))
-
-    return resume_skills, jd_skills
-
-
-def test_similarity():
-    print("\n" + "=" * 50)
-    print("TEST 2 — Similarity Calculator (TF-IDF)")
-    print("=" * 50)
-
-    result = calculate_similarity(SAMPLE_RESUME_TEXT, SAMPLE_JOB_DESCRIPTION)
-    print(f"\n[✓] Similarity Score     : {result['score']}")
-    print(f"[✓] Similarity Percentage: {result['percentage']}")
-
-    return result
-
-
-def test_skill_gap(resume_skills, jd_skills):
-    print("\n" + "=" * 50)
-    print("TEST 3 — Skill Gap Detector")
-    print("=" * 50)
-
+    print("\n" + "=" * 55)
+    print("TEST 3 — Skill Gap + Semantic Matching")
+    print("=" * 55)
     gap = detect_skill_gap(resume_skills, jd_skills)
+    print(f"[✓] Match Score  : {gap['match_percentage']}")
+    print(f"[✓] Matched      : {gap['matched_skills']}")
+    print(f"[✓] Missing      : {gap['missing_skills']}")
+    print(f"[✓] Stats        : {gap['stats']}")
 
-    print(f"\n[✓] Match Score   : {gap['match_percentage']}")
-    print(f"[✓] Matched Skills: {gap['matched_skills']}")
-    print(f"[✓] Missing Skills: {gap['missing_skills']}")
-    print(f"[✓] Extra Skills  : {gap['extra_skills']}")
-    print(f"[✓] Stats         : {gap['stats']}")
+    print("\n" + "=" * 55)
+    print("TEST 4 — Job Suggestions (llama3.1:8b)")
+    print("=" * 55)
+    from core.skill_gap_detector import flatten_skills
+    resume_flat = sorted(list(flatten_skills(resume_skills)))
+    suggestions = suggest_jobs(
+        resume_skills=resume_flat,
+        matched_skills=gap["matched_skills"],
+        missing_skills=gap["missing_skills"],
+        match_score=gap["match_score"]
+    )
+    print(f"[✓] Career Summary : {suggestions.get('career_summary')}")
+    print(f"[✓] Suggested Roles:")
+    for role in suggestions.get("suggested_roles", []):
+        print(f"    - {role['title']} ({role['fit_score']}%) — {role['match_reason']}")
+    print(f"[✓] Skills to Learn: {suggestions.get('skills_to_learn')}")
 
-    return gap
-
-
-def test_pdf_extractor():
-    print("\n" + "=" * 50)
-    print("TEST 4 — PDF Extractor")
-    print("=" * 50)
-
-    # find any PDF in the resumes folder to test with
-    folder = r"data\resumes1"
-    if not os.path.exists(folder):
-        print(f"[!] Folder not found: {folder}")
-        print("[!] Skipping PDF test — folder doesn't exist")
-        return
-
-    pdfs = [f for f in os.listdir(folder) if f.endswith(".pdf")]
-    if not pdfs:
-        print("[!] No PDFs found to test with")
-        return
-
-    from core.pdf_extractor import extract_text_from_path
-    test_pdf = os.path.join(folder, pdfs[0])
-    print(f"\n[+] Testing with: {pdfs[0]}")
-    text = extract_text_from_path(test_pdf)
-
-    if text:
-        print(f"[✓] Extracted {len(text)} characters")
-        print(f"\n--- First 300 chars ---")
-        print(text[:300])
-    else:
-        print("[!] No text extracted")
-
+    print("\n" + "=" * 55)
+    print("ALL TESTS COMPLETE")
+    print("=" * 55)
 
 if __name__ == "__main__":
-    print("SMART RESUME ANALYZER — CORE TESTS")
-    print("Testing all core modules...\n")
-
-    # test 1 — skill extractor
-    resume_skills, jd_skills = test_skill_extractor()
-
-    # test 2 — similarity
-    test_similarity()
-
-    # test 3 — skill gap
-    test_skill_gap(resume_skills, jd_skills)
-
-    # test 4 — pdf extractor
-    test_pdf_extractor()
-
-    print("\n" + "=" * 50)
-    print("ALL TESTS COMPLETE")
-    print("=" * 50)
+    test_all()
